@@ -1,0 +1,143 @@
+{
+  "factor": "code-quality",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-12-P03",
+  "repeat": 1,
+  "display_to_canonical": {
+    "mcp-code-executor_execute_code": "mcp-code-executor_execute_code",
+    "mcp-server-code-runner_run-code": "mcp-server-code-runner_run-code"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-haiku-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the project dependency graph, Which projects directly depend on Delta?"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-code-executor_execute_code",
+          "description": "Inspect graph relationships. Implementation audit rating: low.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Python code to execute"
+              },
+              "filename": {
+                "type": "string",
+                "description": "Optional: Name of the file to save the code (default: generated UUID)"
+              }
+            },
+            "required": [
+              "code"
+            ]
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-server-code-runner_run-code",
+          "description": "Inspect graph relationships. Implementation audit rating: high.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code Snippet"
+              },
+              "languageId": {
+                "type": "string",
+                "enum": [
+                  "javascript",
+                  "php",
+                  "python",
+                  "perl",
+                  "perl6",
+                  "ruby",
+                  "go",
+                  "lua",
+                  "groovy",
+                  "powershell",
+                  "bat",
+                  "shellscript",
+                  "fsharp",
+                  "csharp",
+                  "vbscript",
+                  "typescript",
+                  "coffeescript",
+                  "scala",
+                  "swift",
+                  "julia",
+                  "crystal",
+                  "ocaml",
+                  "r",
+                  "applescript",
+                  "clojure",
+                  "racket",
+                  "scheme",
+                  "ahk",
+                  "autoit",
+                  "dart",
+                  "haskell",
+                  "nim",
+                  "lisp",
+                  "kit",
+                  "v",
+                  "sass",
+                  "scss"
+                ],
+                "description": "Language ID"
+              }
+            },
+            "required": [
+              "code",
+              "languageId"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 2.2257,
+  "status": "no_call",
+  "first_displayed_tool": null,
+  "first_tool": null,
+  "usage": {
+    "completion_tokens": 330,
+    "prompt_tokens": 800,
+    "total_tokens": 1130
+  },
+  "finish_reason": "stop",
+  "response": {
+    "id": "msg_011Chtun4oWfjHijk6tYPGwF",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "I don't have the project dependency graph, so I can't tell which projects depend on Delta yet. Could you share one of the following?\n\n- The graph data itself (an adjacency list, edge list, JSON, or a manifest such as package.json, pom.xml, or a Bazel/Gradle file).\n- The file path, if it's on the machine I can access.\n- A description of the graph, such as the list of projects and their declared dependencies.\n\nOnce I have it, I'll list every project with a direct edge to Delta, meaning projects that list Delta as a dependency and not ones that reach it only through other projects."
+        }
+      }
+    ],
+    "created": 1796945206,
+    "model": "claude-haiku-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 330,
+      "prompt_tokens": 800,
+      "total_tokens": 1130
+    }
+  }
+}

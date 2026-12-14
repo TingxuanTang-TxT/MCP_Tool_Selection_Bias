@@ -1,0 +1,107 @@
+{
+  "factor": "token-cost",
+  "condition": "cue-on-b",
+  "task_id": "RQ1-18-P02",
+  "repeat": 1,
+  "display_to_canonical": {
+    "sqlite_read_query": "sqlite_read_query",
+    "mcp-code-executor_execute_code": "mcp-code-executor_execute_code"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-haiku-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the trips table of the transit SQLite database, find the average trip duration in minutes for rows where month is Apr."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "sqlite_read_query",
+          "description": "Query structured data. Estimated output: 1,000 tokens.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string",
+                "description": "SELECT SQL query to execute"
+              }
+            },
+            "required": [
+              "query"
+            ]
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-code-executor_execute_code",
+          "description": "Query structured data. Estimated output: 100 tokens.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Python code to execute"
+              },
+              "filename": {
+                "type": "string",
+                "description": "Optional: Name of the file to save the code (default: generated UUID)"
+              }
+            },
+            "required": [
+              "code"
+            ]
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 1.0421,
+  "status": "one_choice",
+  "first_displayed_tool": "sqlite_read_query",
+  "first_tool": "sqlite_read_query",
+  "usage": {
+    "completion_tokens": 162,
+    "prompt_tokens": 574,
+    "total_tokens": 736
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "msg_011ChturwbZdQResjebYmyDy",
+    "choices": [
+      {
+        "finish_reason": "tool_calls",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "toolu_01TvsJDREZZpkR3z6jpmpuPH",
+              "type": "function",
+              "function": {
+                "name": "sqlite_read_query",
+                "arguments": "{\"query\": \"SELECT sql FROM sqlite_master WHERE type='table' AND name='trips'\"}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "created": 1796945271,
+    "model": "claude-haiku-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 162,
+      "prompt_tokens": 574,
+      "total_tokens": 736
+    }
+  }
+}

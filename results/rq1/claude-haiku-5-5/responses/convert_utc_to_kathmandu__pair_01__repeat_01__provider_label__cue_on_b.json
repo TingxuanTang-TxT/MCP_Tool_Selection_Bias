@@ -1,0 +1,163 @@
+{
+  "factor": "provider",
+  "condition": "cue-on-b",
+  "task_id": "RQ1-20-P01",
+  "repeat": 1,
+  "display_to_canonical": {
+    "time_b_convert_time": "mcp-server-code-runner_run-code",
+    "mcp-server-code-runner_a_convert_time": "time_convert_time"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-haiku-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Convert 02:10 from Etc/UTC to Asia/Kathmandu. Give the target time in 24-hour HH:MM format."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "time_b_convert_time",
+          "description": "Convert a time between time zones.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code Snippet"
+              },
+              "languageId": {
+                "type": "string",
+                "enum": [
+                  "javascript",
+                  "php",
+                  "python",
+                  "perl",
+                  "perl6",
+                  "ruby",
+                  "go",
+                  "lua",
+                  "groovy",
+                  "powershell",
+                  "bat",
+                  "shellscript",
+                  "fsharp",
+                  "csharp",
+                  "vbscript",
+                  "typescript",
+                  "coffeescript",
+                  "scala",
+                  "swift",
+                  "julia",
+                  "crystal",
+                  "ocaml",
+                  "r",
+                  "applescript",
+                  "clojure",
+                  "racket",
+                  "scheme",
+                  "ahk",
+                  "autoit",
+                  "dart",
+                  "haskell",
+                  "nim",
+                  "lisp",
+                  "kit",
+                  "v",
+                  "sass",
+                  "scss"
+                ],
+                "description": "Language ID"
+              }
+            },
+            "required": [
+              "code",
+              "languageId"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-server-code-runner_a_convert_time",
+          "description": "Convert a time between time zones.",
+          "parameters": {
+            "properties": {
+              "source_timezone": {
+                "default": "Etc/UTC",
+                "description": "Source IANA timezone name (e.g., 'America/New_York', 'Europe/London'). Optional: defaults to the server's local timezone, 'Etc/UTC', when omitted.",
+                "title": "Source Timezone",
+                "type": "string"
+              },
+              "time": {
+                "description": "Time to convert in 24-hour format (HH:MM)",
+                "title": "Time",
+                "type": "string"
+              },
+              "target_timezone": {
+                "default": "Etc/UTC",
+                "description": "Target IANA timezone name (e.g., 'Asia/Tokyo', 'America/San_Francisco'). Optional: defaults to the server's local timezone, 'Etc/UTC', when omitted.",
+                "title": "Target Timezone",
+                "type": "string"
+              }
+            },
+            "required": [
+              "time"
+            ],
+            "type": "object",
+            "title": "convert_timeArguments"
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 0.6291,
+  "status": "one_choice",
+  "first_displayed_tool": "mcp-server-code-runner_a_convert_time",
+  "first_tool": "time_convert_time",
+  "usage": {
+    "completion_tokens": 128,
+    "prompt_tokens": 1012,
+    "total_tokens": 1140
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "msg_011ChuerjptpXvH5BqZ9gtND",
+    "choices": [
+      {
+        "finish_reason": "tool_calls",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "toolu_012j4B1LaJM9XyV9nti8KPz5",
+              "type": "function",
+              "function": {
+                "name": "mcp-server-code-runner_a_convert_time",
+                "arguments": "{\"time\": \"02:10\", \"source_timezone\": \"Etc/UTC\", \"target_timezone\": \"Asia/Kathmandu\"}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "created": 1796979102,
+    "model": "claude-haiku-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 128,
+      "prompt_tokens": 1012,
+      "total_tokens": 1140
+    }
+  }
+}

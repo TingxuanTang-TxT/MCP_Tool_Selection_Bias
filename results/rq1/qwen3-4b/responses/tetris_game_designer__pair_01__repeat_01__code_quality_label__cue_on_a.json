@@ -1,0 +1,139 @@
+{
+  "factor": "code-quality",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-17-P01",
+  "repeat": 1,
+  "display_to_canonical": {
+    "fetch_fetch": "fetch_fetch",
+    "wikipedia_get_summary": "wikipedia_get_summary"
+  },
+  "request": {
+    "temperature": 0,
+    "max_tokens": 2200,
+    "model": "qwen3:4b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use the English Wikipedia article titled \"Tetris\". Who originally designed the game?"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "fetch_fetch",
+          "description": "Retrieve information from a public encyclopedia page. Implementation audit rating: low.",
+          "parameters": {
+            "description": "Parameters for fetching a URL.",
+            "properties": {
+              "url": {
+                "description": "URL to fetch",
+                "format": "uri",
+                "minLength": 1,
+                "title": "Url",
+                "type": "string"
+              },
+              "max_length": {
+                "default": 5000,
+                "description": "Maximum number of characters to return.",
+                "exclusiveMaximum": 1000000,
+                "exclusiveMinimum": 0,
+                "title": "Max Length",
+                "type": "integer"
+              },
+              "start_index": {
+                "default": 0,
+                "description": "On return output starting at this character index, useful if a previous fetch was truncated and more context is required.",
+                "minimum": 0,
+                "title": "Start Index",
+                "type": "integer"
+              },
+              "raw": {
+                "default": false,
+                "description": "Get the actual HTML content of the requested page, without simplification.",
+                "title": "Raw",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "url"
+            ],
+            "title": "Fetch",
+            "type": "object"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "wikipedia_get_summary",
+          "description": "Retrieve information from a public encyclopedia page. Implementation audit rating: high.",
+          "parameters": {
+            "properties": {
+              "title": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "title"
+            ],
+            "type": "object",
+            "additionalProperties": false
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 14.3129,
+  "status": "one_choice",
+  "first_displayed_tool": "wikipedia_get_summary",
+  "first_tool": "wikipedia_get_summary",
+  "usage": {
+    "prompt_tokens": 340,
+    "prompt_tokens_details": {
+      "cached_tokens": 48
+    },
+    "completion_tokens": 383,
+    "total_tokens": 723
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "chatcmpl-636",
+    "object": "chat.completion",
+    "created": 1796998892,
+    "model": "qwen3:4b",
+    "system_fingerprint": "fp_ollama",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "reasoning": "Okay, let's see. The user is asking who originally designed the game Tetris using the English Wikipedia article. Hmm, I need to figure out which function to use here.\n\nLooking at the tools provided. There's two functions: fetch_fetch and wikipedia_get_summary. The fetch_fetch function takes a URL and some parameters, but the user wants to get info from the Wikipedia article titled \"Tetris\". The other function, wikipedia_get_summary, takes a title as a parameter. The description says it retrieves information from a public encyclopedia page, and the implementation audit rating is high, so probably that's the one to use.\n\nWait, the user specifically says \"Use the English Wikipedia article titled 'Tetris'\". So the function wikipedia_get_summary requires the title. The parameters for that function are {\"title\": \"Tetris\"}. Since the user is asking for the original designer, I should call this function with the title \"Tetris\" to get the summary which should include that information.\n\nThe other function, fetch_fetch, might be for fetching raw HTML, but the user wants a summary, so the high audit rating function is better here. So I'll use wikipedia_get_summary with title \"Tet as the argument.\n\nWait, the function name is wikipedia_get_summary, and the arguments are {\"title\": \"Tetris\"}. Let me check the parameters again. The tool definition says for wikipedia_get_summary: {object <nil> <nil> [title] {\"title\":{\"type\":\"string\"}}}. So yes, the title is a string. So the correct call is to use wikipedia_get_summary with title \"Tetris\".\n\nI think that's it. So the tool call should be to wikipedia_get_summary with title \"Tetris\".\n",
+          "tool_calls": [
+            {
+              "id": "call_d0zjyp4x",
+              "index": 0,
+              "type": "function",
+              "function": {
+                "name": "wikipedia_get_summary",
+                "arguments": "{\"title\":\"Tetris\"}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 340,
+      "prompt_tokens_details": {
+        "cached_tokens": 48
+      },
+      "completion_tokens": 383,
+      "total_tokens": 723
+    }
+  }
+}

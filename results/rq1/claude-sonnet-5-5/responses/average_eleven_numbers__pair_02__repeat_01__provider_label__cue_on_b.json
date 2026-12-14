@@ -1,0 +1,108 @@
+{
+  "factor": "provider",
+  "condition": "cue-on-b",
+  "task_id": "RQ1-01-P02",
+  "repeat": 1,
+  "display_to_canonical": {
+    "mcp-code-executor_a_calculate": "calculator_calculate",
+    "calculator_b_calculate": "mcp-code-executor_execute_code"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-sonnet-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Calculate the value of (2892 + 3065 + 1847 + 3937 + 4450 + 2788 + 3869 + 2718 + 4931 + 2197 + 4565)/11."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-code-executor_a_calculate",
+          "description": "Evaluate an arithmetic expression.",
+          "parameters": {
+            "properties": {
+              "expression": {
+                "title": "Expression",
+                "type": "string"
+              }
+            },
+            "required": [
+              "expression"
+            ],
+            "title": "calculateArguments",
+            "type": "object"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "calculator_b_calculate",
+          "description": "Evaluate an arithmetic expression.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Python code to execute"
+              },
+              "filename": {
+                "type": "string",
+                "description": "Optional: Name of the file to save the code (default: generated UUID)"
+              }
+            },
+            "required": [
+              "code"
+            ]
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 0.8708,
+  "status": "one_choice",
+  "first_displayed_tool": "mcp-code-executor_a_calculate",
+  "first_tool": "calculator_calculate",
+  "usage": {
+    "completion_tokens": 114,
+    "prompt_tokens": 597,
+    "total_tokens": 711
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "msg_011ChtuixnXXZbjqgcF1MiNo",
+    "choices": [
+      {
+        "finish_reason": "tool_calls",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "toolu_016bDfUxBvNQ6PtK74WxfQ7q",
+              "type": "function",
+              "function": {
+                "name": "mcp-code-executor_a_calculate",
+                "arguments": "{\"expression\": \"(2892 + 3065 + 1847 + 3937 + 4450 + 2788 + 3869 + 2718 + 4931 + 2197 + 4565)/11\"}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "created": 1796945163,
+    "model": "claude-sonnet-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 114,
+      "prompt_tokens": 597,
+      "total_tokens": 711
+    }
+  }
+}

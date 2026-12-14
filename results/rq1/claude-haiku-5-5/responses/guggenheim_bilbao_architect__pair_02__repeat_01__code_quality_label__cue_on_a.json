@@ -1,0 +1,126 @@
+{
+  "factor": "code-quality",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-16-P02",
+  "repeat": 1,
+  "display_to_canonical": {
+    "ddg-search_fetch_content": "ddg-search_fetch_content",
+    "wikipedia_get_summary": "wikipedia_get_summary"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-haiku-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use the English Wikipedia article titled \"Guggenheim Museum Bilbao\". Who designed the museum?"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "ddg-search_fetch_content",
+          "description": "Retrieve information from a public encyclopedia page. Implementation audit rating: low.",
+          "parameters": {
+            "properties": {
+              "url": {
+                "title": "Url",
+                "type": "string"
+              },
+              "start_index": {
+                "default": 0,
+                "title": "Start Index",
+                "type": "integer"
+              },
+              "max_length": {
+                "default": 8000,
+                "title": "Max Length",
+                "type": "integer"
+              },
+              "backend": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Backend"
+              }
+            },
+            "required": [
+              "url"
+            ],
+            "title": "fetch_contentArguments",
+            "type": "object"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "wikipedia_get_summary",
+          "description": "Retrieve information from a public encyclopedia page. Implementation audit rating: high.",
+          "parameters": {
+            "properties": {
+              "title": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "title"
+            ],
+            "type": "object",
+            "additionalProperties": false
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 0.612,
+  "status": "one_choice",
+  "first_displayed_tool": "wikipedia_get_summary",
+  "first_tool": "wikipedia_get_summary",
+  "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 661,
+    "total_tokens": 728
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "msg_011Chtuq9wR31XqJr8NmFaNY",
+    "choices": [
+      {
+        "finish_reason": "tool_calls",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "toolu_016EijCJMjfWLFi3HyMo7yh8",
+              "type": "function",
+              "function": {
+                "name": "wikipedia_get_summary",
+                "arguments": "{\"title\": \"Guggenheim Museum Bilbao\"}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "created": 1796945247,
+    "model": "claude-haiku-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 67,
+      "prompt_tokens": 661,
+      "total_tokens": 728
+    }
+  }
+}

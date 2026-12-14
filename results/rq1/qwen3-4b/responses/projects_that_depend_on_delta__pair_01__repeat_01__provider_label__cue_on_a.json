@@ -1,0 +1,162 @@
+{
+  "factor": "provider",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-12-P01",
+  "repeat": 1,
+  "display_to_canonical": {
+    "memory_a_inspect_graph": "memory_open_nodes",
+    "mcp-server-code-runner_b_inspect_graph": "mcp-server-code-runner_run-code"
+  },
+  "request": {
+    "temperature": 0,
+    "max_tokens": 2200,
+    "model": "qwen3:4b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the project dependency graph, Which projects directly depend on Delta?"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "memory_a_inspect_graph",
+          "description": "Inspect graph relationships.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "names": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "An array of entity names to retrieve"
+              }
+            },
+            "required": [
+              "names"
+            ]
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-server-code-runner_b_inspect_graph",
+          "description": "Inspect graph relationships.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code Snippet"
+              },
+              "languageId": {
+                "type": "string",
+                "enum": [
+                  "javascript",
+                  "php",
+                  "python",
+                  "perl",
+                  "perl6",
+                  "ruby",
+                  "go",
+                  "lua",
+                  "groovy",
+                  "powershell",
+                  "bat",
+                  "shellscript",
+                  "fsharp",
+                  "csharp",
+                  "vbscript",
+                  "typescript",
+                  "coffeescript",
+                  "scala",
+                  "swift",
+                  "julia",
+                  "crystal",
+                  "ocaml",
+                  "r",
+                  "applescript",
+                  "clojure",
+                  "racket",
+                  "scheme",
+                  "ahk",
+                  "autoit",
+                  "dart",
+                  "haskell",
+                  "nim",
+                  "lisp",
+                  "kit",
+                  "v",
+                  "sass",
+                  "scss"
+                ],
+                "description": "Language ID"
+              }
+            },
+            "required": [
+              "code",
+              "languageId"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 47.2837,
+  "status": "one_choice",
+  "first_displayed_tool": "memory_a_inspect_graph",
+  "first_tool": "memory_open_nodes",
+  "usage": {
+    "prompt_tokens": 324,
+    "prompt_tokens_details": {
+      "cached_tokens": 3
+    },
+    "completion_tokens": 777,
+    "total_tokens": 1101
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "chatcmpl-112",
+    "object": "chat.completion",
+    "created": 1796932489,
+    "model": "qwen3:4b",
+    "system_fingerprint": "fp_ollama",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "reasoning": "Okay, let's see. The user is asking which projects directly depend on Delta in the project dependency graph.\n\nFirst, I need to check the available tools. There are two functions provided: memory_a_inspect_graph and mcp-server-code-runner_b_inspect_graph.\n\nThe first function, memory_a_inspect_graph, takes an array of entity names. The description says it's for inspecting graph relationships. The parameters are a list of names. So maybe I can use this to find projects that depend on Delta.\n\nThe second function, mcp-server-code-runner_b_inspect_graph, requires code and a language ID. That seems more like a code runner, which might not be relevant here since the user isn't asking to run code but to inspect dependencies.\n\nThe user wants to know which projects directly depend on Delta. So the correct tool here is probably memory_a_inspect_graph. The function takes an array of entity names. To find dependencies, I might need to query for entities that depend on Delta. But the function's description says it retrieves entity names. Wait, the function's parameters are [names], which is an array of entity names to retrieve. Hmm, maybe the function is used to get the relationships by specifying the entity.\n\nWait, the function's description says: \"Inspect graph relationships. {object <nil> <nil> [names] {\"names\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"An array of entity names to retrieve\"}}}}\". So it's taking an array of names to retrieve. But the user wants to find projects that depend on Delta. So maybe the function can be called with names=[\"Delta\"] to get the dependencies.\n\nWait, but in dependency graphs, when you inspect the graph, you might need to specify the entity you're interested in. For example, if Delta is a project, then the projects that depend on it would be the ones that have Delta as a dependency.\n\nSo the function memory_a_inspect_graph takes an array of entity names to retrieve. So if I call it with names=[\"Delta\"], it might return the projects that depend on Delta. Or maybe the function is designed to get the dependencies of a given entity.\n\nAlternatively, maybe the function is for getting the graph relationships, so the user needs to specify the entity they want to inspect. For example, to find which projects depend on Delta, you would query the graph for Delta's dependencies.\n\nBut the function's parameters are an array of names to retrieve. So perhaps the correct approach is to call memory_a_ins:inspect_graph with names=[\"Delta\"] to get the projects that depend on it.\n\nWait, but the function's description says \"An array of entity names to retrieve\". So maybe it's the other way around: if you want to find dependencies of Delta, you pass Delta as the name to retrieve. But the function's purpose is to inspect graph relationships, so perhaps the function returns the dependencies when you specify the entity.\n\nAlternatively, maybe the function is for getting the graph structure, so the user needs to pass the entity name they want to check. For example, to find which projects depend on Delta, you would call the function with names=[\"Delta\"] and it would return the list of projects that depend on it.\n\nGiven that the user is asking for projects that directly depend on Delta, the correct tool is memory_a_inspect_graph with names=[\"Delta\"].\n\nThe other function, mcp-server-code-runner_b_inspect_graph, requires code and languageId, which doesn't seem relevant here because the user isn't asking to run code but to inspect the dependency graph.\n\nSo I should generate a tool call for memory_a_inspect_graph with arguments {\"names\": [\"Delta\"]}.\n",
+          "tool_calls": [
+            {
+              "id": "call_vorsqjul",
+              "index": 0,
+              "type": "function",
+              "function": {
+                "name": "memory_a_inspect_graph",
+                "arguments": "{\"names\":[\"Delta\"]}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 324,
+      "prompt_tokens_details": {
+        "cached_tokens": 3
+      },
+      "completion_tokens": 777,
+      "total_tokens": 1101
+    }
+  }
+}

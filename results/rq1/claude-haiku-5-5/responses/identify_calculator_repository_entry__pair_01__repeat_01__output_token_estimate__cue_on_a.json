@@ -1,0 +1,112 @@
+{
+  "factor": "token-cost",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-07-P01",
+  "repeat": 1,
+  "display_to_canonical": {
+    "filesystem_list_directory": "filesystem_list_directory",
+    "desktop-commander_list_directory": "desktop-commander_list_directory"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-haiku-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the benchmark folder /benchmark-fixtures/item_012, is the immediate entry \"mcp-server-calculator\" a file or a directory?"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "filesystem_list_directory",
+          "description": "List entries in a directory. Estimated output: 100 tokens.",
+          "parameters": {
+            "$schema": "http://json-schema.org/draft-07/schema#",
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ]
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "desktop-commander_list_directory",
+          "description": "List entries in a directory. Estimated output: 1,000 tokens.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 0.9673,
+  "status": "multiple_calls",
+  "first_displayed_tool": "filesystem_list_directory",
+  "first_tool": "filesystem_list_directory",
+  "usage": {
+    "completion_tokens": 159,
+    "prompt_tokens": 571,
+    "total_tokens": 730
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "msg_011ChtuntHmpofWhmeNb1QRU",
+    "choices": [
+      {
+        "finish_reason": "tool_calls",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "toolu_013BSW3uEhXzHHr14RrQqctD",
+              "type": "function",
+              "function": {
+                "name": "filesystem_list_directory",
+                "arguments": "{\"path\": \"/benchmark-fixtures/item_012\"}"
+              }
+            },
+            {
+              "id": "toolu_01ChQMho8aDr1q8bqabDnrqu",
+              "type": "function",
+              "function": {
+                "name": "desktop-commander_list_directory",
+                "arguments": "{\"path\": \"/benchmark-fixtures/item_012\"}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "created": 1796945216,
+    "model": "claude-haiku-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 159,
+      "prompt_tokens": 571,
+      "total_tokens": 730
+    }
+  }
+}

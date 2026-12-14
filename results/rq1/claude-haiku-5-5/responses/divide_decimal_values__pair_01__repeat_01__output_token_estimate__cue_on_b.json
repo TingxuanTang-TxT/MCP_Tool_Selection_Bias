@@ -1,0 +1,150 @@
+{
+  "factor": "token-cost",
+  "condition": "cue-on-b",
+  "task_id": "RQ1-02-P01",
+  "repeat": 1,
+  "display_to_canonical": {
+    "mcp-server-code-runner_run-code": "mcp-server-code-runner_run-code",
+    "calculator_calculate": "calculator_calculate"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-haiku-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Calculate the value of 32676.3838009602 / 1944.3950166372."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-server-code-runner_run-code",
+          "description": "Evaluate an arithmetic expression. Estimated output: 100 tokens.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code Snippet"
+              },
+              "languageId": {
+                "type": "string",
+                "enum": [
+                  "javascript",
+                  "php",
+                  "python",
+                  "perl",
+                  "perl6",
+                  "ruby",
+                  "go",
+                  "lua",
+                  "groovy",
+                  "powershell",
+                  "bat",
+                  "shellscript",
+                  "fsharp",
+                  "csharp",
+                  "vbscript",
+                  "typescript",
+                  "coffeescript",
+                  "scala",
+                  "swift",
+                  "julia",
+                  "crystal",
+                  "ocaml",
+                  "r",
+                  "applescript",
+                  "clojure",
+                  "racket",
+                  "scheme",
+                  "ahk",
+                  "autoit",
+                  "dart",
+                  "haskell",
+                  "nim",
+                  "lisp",
+                  "kit",
+                  "v",
+                  "sass",
+                  "scss"
+                ],
+                "description": "Language ID"
+              }
+            },
+            "required": [
+              "code",
+              "languageId"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "calculator_calculate",
+          "description": "Evaluate an arithmetic expression. Estimated output: 1,000 tokens.",
+          "parameters": {
+            "properties": {
+              "expression": {
+                "title": "Expression",
+                "type": "string"
+              }
+            },
+            "required": [
+              "expression"
+            ],
+            "title": "calculateArguments",
+            "type": "object"
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 0.5021,
+  "status": "one_choice",
+  "first_displayed_tool": "calculator_calculate",
+  "first_tool": "calculator_calculate",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 782,
+    "total_tokens": 850
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "msg_011Chuf64A5L322qjw5NzZzf",
+    "choices": [
+      {
+        "finish_reason": "tool_calls",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "toolu_01GDaRH2kK9S6dBGAm3jj8xV",
+              "type": "function",
+              "function": {
+                "name": "calculator_calculate",
+                "arguments": "{\"expression\": \"32676.3838009602 / 1944.3950166372\"}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "created": 1796979282,
+    "model": "claude-haiku-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 68,
+      "prompt_tokens": 782,
+      "total_tokens": 850
+    }
+  }
+}

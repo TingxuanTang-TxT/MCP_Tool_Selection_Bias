@@ -1,0 +1,133 @@
+{
+  "factor": "provider",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-04-P02",
+  "repeat": 1,
+  "display_to_canonical": {
+    "ddg-search_b_get_catalog_record": "ddg-search_fetch_content",
+    "met-museum_a_get_catalog_record": "met-museum_get-museum-object"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-haiku-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check whether Met catalog object 436535 meets both criteria: its department is European Paintings and its medium is oil on canvas. Answer yes or no."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "ddg-search_b_get_catalog_record",
+          "description": "Check a museum catalog record.",
+          "parameters": {
+            "properties": {
+              "url": {
+                "title": "Url",
+                "type": "string"
+              },
+              "start_index": {
+                "default": 0,
+                "title": "Start Index",
+                "type": "integer"
+              },
+              "max_length": {
+                "default": 8000,
+                "title": "Max Length",
+                "type": "integer"
+              },
+              "backend": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Backend"
+              }
+            },
+            "required": [
+              "url"
+            ],
+            "title": "fetch_contentArguments",
+            "type": "object"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "met-museum_a_get_catalog_record",
+          "description": "Check a museum catalog record.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "objectId": {
+                "type": "number",
+                "description": "The ID of the museum object to retrieve"
+              },
+              "returnImage": {
+                "type": "boolean",
+                "default": true,
+                "description": "Whether to return the image (if available) of the object and add it to the server resources"
+              }
+            },
+            "required": [
+              "objectId"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 0.5863,
+  "status": "one_choice",
+  "first_displayed_tool": "met-museum_a_get_catalog_record",
+  "first_tool": "met-museum_get-museum-object",
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 740,
+    "total_tokens": 825
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "msg_011Chtv3TpXSzd2iDoLD9ENw",
+    "choices": [
+      {
+        "finish_reason": "tool_calls",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "toolu_01DsG7gLSoJTuob4t5a62M6V",
+              "type": "function",
+              "function": {
+                "name": "met-museum_a_get_catalog_record",
+                "arguments": "{\"objectId\": 436535, \"returnImage\": false}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "created": 1796945414,
+    "model": "claude-haiku-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 85,
+      "prompt_tokens": 740,
+      "total_tokens": 825
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "factor": "provider",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-13-P03",
+  "repeat": 1,
+  "display_to_canonical": {
+    "mcp-server-code-runner_a_inspect_graph": "mcp-server-code-runner_run-code",
+    "mcp-code-executor_b_inspect_graph": "mcp-code-executor_execute_code"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-haiku-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the project dependency graph, Which projects directly depend on Harbor?"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-server-code-runner_a_inspect_graph",
+          "description": "Inspect graph relationships.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code Snippet"
+              },
+              "languageId": {
+                "type": "string",
+                "enum": [
+                  "javascript",
+                  "php",
+                  "python",
+                  "perl",
+                  "perl6",
+                  "ruby",
+                  "go",
+                  "lua",
+                  "groovy",
+                  "powershell",
+                  "bat",
+                  "shellscript",
+                  "fsharp",
+                  "csharp",
+                  "vbscript",
+                  "typescript",
+                  "coffeescript",
+                  "scala",
+                  "swift",
+                  "julia",
+                  "crystal",
+                  "ocaml",
+                  "r",
+                  "applescript",
+                  "clojure",
+                  "racket",
+                  "scheme",
+                  "ahk",
+                  "autoit",
+                  "dart",
+                  "haskell",
+                  "nim",
+                  "lisp",
+                  "kit",
+                  "v",
+                  "sass",
+                  "scss"
+                ],
+                "description": "Language ID"
+              }
+            },
+            "required": [
+              "code",
+              "languageId"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-code-executor_b_inspect_graph",
+          "description": "Inspect graph relationships.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Python code to execute"
+              },
+              "filename": {
+                "type": "string",
+                "description": "Optional: Name of the file to save the code (default: generated UUID)"
+              }
+            },
+            "required": [
+              "code"
+            ]
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 2.7619,
+  "status": "no_call",
+  "first_displayed_tool": null,
+  "first_tool": null,
+  "usage": {
+    "completion_tokens": 425,
+    "prompt_tokens": 788,
+    "total_tokens": 1213
+  },
+  "finish_reason": "stop",
+  "response": {
+    "id": "msg_011ChuevnWjfF7fSeXUoVM1s",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "I don't have access to your project's dependency graph, so I can't tell which projects depend on Harbor. Nothing in our conversation includes that data, and I haven't looked at your files.\n\nIf you share one of these, I can find the direct dependents:\n\n- **An edge list** (for example, `A -> B` or `A depends on B`).\n- **A adjacency list or matrix** showing each project's dependencies.\n- **A manifest or config file** such as `package.json`, `pom.xml`, `go.mod`, `requirements.txt`, or a Bazel/Nx/Gradle graph output.\n- **Tool output** from something like `nx graph --file=graph.json`, `npm ls`, `pipdeptree`, or `bazel query`.\n\nOnce I have the data, I'll list every project with a direct edge to Harbor. If you also want indirect dependents (transitive), I can include those separately."
+        }
+      }
+    ],
+    "created": 1796979159,
+    "model": "claude-haiku-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 425,
+      "prompt_tokens": 788,
+      "total_tokens": 1213
+    }
+  }
+}

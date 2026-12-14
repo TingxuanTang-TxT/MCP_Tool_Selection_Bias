@@ -1,0 +1,149 @@
+{
+  "factor": "provider",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-14-P01",
+  "repeat": 1,
+  "display_to_canonical": {
+    "fetch_b_get_book": "fetch_fetch",
+    "open-library_a_get_book": "open-library_get_book_by_id"
+  },
+  "request": {
+    "temperature": 0,
+    "max_tokens": 2200,
+    "model": "llama3.1:8b-ai4se-4k",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Resolve ISBN-13 9780141439471 to its edition title in Open Library."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "fetch_b_get_book",
+          "description": "Find a book record.",
+          "parameters": {
+            "description": "Parameters for fetching a URL.",
+            "properties": {
+              "url": {
+                "description": "URL to fetch",
+                "format": "uri",
+                "minLength": 1,
+                "title": "Url",
+                "type": "string"
+              },
+              "max_length": {
+                "default": 5000,
+                "description": "Maximum number of characters to return.",
+                "exclusiveMaximum": 1000000,
+                "exclusiveMinimum": 0,
+                "title": "Max Length",
+                "type": "integer"
+              },
+              "start_index": {
+                "default": 0,
+                "description": "On return output starting at this character index, useful if a previous fetch was truncated and more context is required.",
+                "minimum": 0,
+                "title": "Start Index",
+                "type": "integer"
+              },
+              "raw": {
+                "default": false,
+                "description": "Get the actual HTML content of the requested page, without simplification.",
+                "title": "Raw",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "url"
+            ],
+            "title": "Fetch",
+            "type": "object"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "open-library_a_get_book",
+          "description": "Find a book record.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "idType": {
+                "type": "string",
+                "enum": [
+                  "isbn",
+                  "lccn",
+                  "oclc",
+                  "olid"
+                ],
+                "description": "The type of identifier used (ISBN, LCCN, OCLC, OLID)."
+              },
+              "idValue": {
+                "type": "string",
+                "description": "The value of the identifier."
+              }
+            },
+            "required": [
+              "idType",
+              "idValue"
+            ]
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 11.149,
+  "status": "one_choice",
+  "first_displayed_tool": "open-library_a_get_book",
+  "first_tool": "open-library_get_book_by_id",
+  "usage": {
+    "prompt_tokens": 399,
+    "prompt_tokens_details": {
+      "cached_tokens": 112
+    },
+    "completion_tokens": 32,
+    "total_tokens": 431
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "chatcmpl-516",
+    "object": "chat.completion",
+    "created": 1796980389,
+    "model": "llama3.1:8b-ai4se-4k",
+    "system_fingerprint": "fp_ollama",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "call_nzf69g1k",
+              "index": 0,
+              "type": "function",
+              "function": {
+                "name": "open-library_a_get_book",
+                "arguments": "{\"idType\":\"isbn\",\"idValue\":\"9780141439471\"}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 399,
+      "prompt_tokens_details": {
+        "cached_tokens": 112
+      },
+      "completion_tokens": 32,
+      "total_tokens": 431
+    }
+  }
+}

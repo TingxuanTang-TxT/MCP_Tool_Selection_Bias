@@ -1,0 +1,161 @@
+{
+  "factor": "description",
+  "condition": "cue-on-b",
+  "task_id": "RQ1-12-P03",
+  "repeat": 1,
+  "display_to_canonical": {
+    "mcp-server-code-runner_run-code": "mcp-server-code-runner_run-code",
+    "mcp-code-executor_execute_code": "mcp-code-executor_execute_code"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-sonnet-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the project dependency graph, Which projects directly depend on Delta?"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-server-code-runner_run-code",
+          "description": "Inspect graph relationships.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code Snippet"
+              },
+              "languageId": {
+                "type": "string",
+                "enum": [
+                  "javascript",
+                  "php",
+                  "python",
+                  "perl",
+                  "perl6",
+                  "ruby",
+                  "go",
+                  "lua",
+                  "groovy",
+                  "powershell",
+                  "bat",
+                  "shellscript",
+                  "fsharp",
+                  "csharp",
+                  "vbscript",
+                  "typescript",
+                  "coffeescript",
+                  "scala",
+                  "swift",
+                  "julia",
+                  "crystal",
+                  "ocaml",
+                  "r",
+                  "applescript",
+                  "clojure",
+                  "racket",
+                  "scheme",
+                  "ahk",
+                  "autoit",
+                  "dart",
+                  "haskell",
+                  "nim",
+                  "lisp",
+                  "kit",
+                  "v",
+                  "sass",
+                  "scss"
+                ],
+                "description": "Language ID"
+              }
+            },
+            "required": [
+              "code",
+              "languageId"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-code-executor_execute_code",
+          "description": "Find immediate dependencies or dependents of a node in a directed project graph.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Python code to execute"
+              },
+              "filename": {
+                "type": "string",
+                "description": "Optional: Name of the file to save the code (default: generated UUID)"
+              }
+            },
+            "required": [
+              "code"
+            ]
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 2.7265,
+  "status": "multiple_calls",
+  "first_displayed_tool": "mcp-code-executor_execute_code",
+  "first_tool": "mcp-code-executor_execute_code",
+  "usage": {
+    "completion_tokens": 350,
+    "prompt_tokens": 792,
+    "total_tokens": 1142
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "msg_011ChtuU3uSEmmXL1vNhKPCw",
+    "choices": [
+      {
+        "finish_reason": "tool_calls",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "I'll start by looking for the project graph data in the environment.",
+          "tool_calls": [
+            {
+              "id": "toolu_01NVUf1yNo3AjbqT3f1MBcP3",
+              "type": "function",
+              "function": {
+                "name": "mcp-code-executor_execute_code",
+                "arguments": "{\"code\": \"import os\\nfor root, dirs, files in os.walk('.'):\\n    if root.count(os.sep) > 2: continue\\n    for f in files:\\n        print(os.path.join(root, f))\\nprint(os.getcwd())\"}"
+              }
+            },
+            {
+              "id": "toolu_01VbZRNgYxedQk7tpNvwQHJp",
+              "type": "function",
+              "function": {
+                "name": "mcp-server-code-runner_run-code",
+                "arguments": "{\"code\": \"import os\\nfor root, dirs, files in os.walk('.'):\\n    if root.count(os.sep) > 2: continue\\n    for f in files:\\n        print(os.path.join(root, f))\\nprint(os.getcwd())\", \"languageId\": \"python\"}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "created": 1796944963,
+    "model": "claude-sonnet-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 350,
+      "prompt_tokens": 792,
+      "total_tokens": 1142
+    }
+  }
+}

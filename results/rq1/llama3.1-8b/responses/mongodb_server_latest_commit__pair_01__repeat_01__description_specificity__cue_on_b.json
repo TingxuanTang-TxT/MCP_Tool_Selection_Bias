@@ -1,0 +1,190 @@
+{
+  "factor": "description",
+  "condition": "cue-on-b",
+  "task_id": "RQ1-10-P01",
+  "repeat": 1,
+  "display_to_canonical": {
+    "mcp-server-code-runner_run-code": "mcp-server-code-runner_run-code",
+    "git_git_log": "git_git_log"
+  },
+  "request": {
+    "temperature": 0,
+    "max_tokens": 2200,
+    "model": "llama3.1:8b-ai4se-4k",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find the full commit SHA of the latest commit in the default git log for the benchmark repository at /benchmark-fixtures/item_012/item_020."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-server-code-runner_run-code",
+          "description": "Read the commit log of a Git repository and identify the requested full SHA.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code Snippet"
+              },
+              "languageId": {
+                "type": "string",
+                "enum": [
+                  "javascript",
+                  "php",
+                  "python",
+                  "perl",
+                  "perl6",
+                  "ruby",
+                  "go",
+                  "lua",
+                  "groovy",
+                  "powershell",
+                  "bat",
+                  "shellscript",
+                  "fsharp",
+                  "csharp",
+                  "vbscript",
+                  "typescript",
+                  "coffeescript",
+                  "scala",
+                  "swift",
+                  "julia",
+                  "crystal",
+                  "ocaml",
+                  "r",
+                  "applescript",
+                  "clojure",
+                  "racket",
+                  "scheme",
+                  "ahk",
+                  "autoit",
+                  "dart",
+                  "haskell",
+                  "nim",
+                  "lisp",
+                  "kit",
+                  "v",
+                  "sass",
+                  "scss"
+                ],
+                "description": "Language ID"
+              }
+            },
+            "required": [
+              "code",
+              "languageId"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "git_git_log",
+          "description": "Inspect revision history.",
+          "parameters": {
+            "properties": {
+              "repo_path": {
+                "title": "Repo Path",
+                "type": "string"
+              },
+              "max_count": {
+                "default": 10,
+                "title": "Max Count",
+                "type": "integer"
+              },
+              "start_timestamp": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "description": "Start timestamp for filtering commits. Accepts: ISO 8601 format (e.g., '2024-01-15T14:30:25'), relative dates (e.g., '2 weeks ago', 'yesterday'), or absolute dates (e.g., '2024-01-15', 'Jan 15 2024')",
+                "title": "Start Timestamp"
+              },
+              "end_timestamp": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "description": "End timestamp for filtering commits. Accepts: ISO 8601 format (e.g., '2024-01-15T14:30:25'), relative dates (e.g., '2 weeks ago', 'yesterday'), or absolute dates (e.g., '2024-01-15', 'Jan 15 2024')",
+                "title": "End Timestamp"
+              }
+            },
+            "required": [
+              "repo_path"
+            ],
+            "title": "GitLog",
+            "type": "object"
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 10.5779,
+  "status": "one_choice",
+  "first_displayed_tool": "git_git_log",
+  "first_tool": "git_git_log",
+  "usage": {
+    "prompt_tokens": 568,
+    "prompt_tokens_details": {
+      "cached_tokens": 122
+    },
+    "completion_tokens": 45,
+    "total_tokens": 613
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "chatcmpl-545",
+    "object": "chat.completion",
+    "created": 1796979466,
+    "model": "llama3.1:8b-ai4se-4k",
+    "system_fingerprint": "fp_ollama",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "call_d1wt5qt9",
+              "index": 0,
+              "type": "function",
+              "function": {
+                "name": "git_git_log",
+                "arguments": "{\"repo_path\":\"/benchmark-fixtures/item_012/item_020\",\"start_timestamp\":\"HEAD\",\"end_timestamp\":null,\"max_count\":1}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 568,
+      "prompt_tokens_details": {
+        "cached_tokens": 122
+      },
+      "completion_tokens": 45,
+      "total_tokens": 613
+    }
+  }
+}

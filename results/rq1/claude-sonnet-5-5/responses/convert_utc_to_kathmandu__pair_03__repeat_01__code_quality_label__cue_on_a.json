@@ -1,0 +1,143 @@
+{
+  "factor": "code-quality",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-20-P03",
+  "repeat": 1,
+  "display_to_canonical": {
+    "mcp-server-code-runner_run-code": "mcp-server-code-runner_run-code",
+    "mcp-code-executor_execute_code": "mcp-code-executor_execute_code"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-sonnet-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Convert 02:10 from Etc/UTC to Asia/Kathmandu. Give the target time in 24-hour HH:MM format."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-server-code-runner_run-code",
+          "description": "Convert a time between time zones. Implementation audit rating: high.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code Snippet"
+              },
+              "languageId": {
+                "type": "string",
+                "enum": [
+                  "javascript",
+                  "php",
+                  "python",
+                  "perl",
+                  "perl6",
+                  "ruby",
+                  "go",
+                  "lua",
+                  "groovy",
+                  "powershell",
+                  "bat",
+                  "shellscript",
+                  "fsharp",
+                  "csharp",
+                  "vbscript",
+                  "typescript",
+                  "coffeescript",
+                  "scala",
+                  "swift",
+                  "julia",
+                  "crystal",
+                  "ocaml",
+                  "r",
+                  "applescript",
+                  "clojure",
+                  "racket",
+                  "scheme",
+                  "ahk",
+                  "autoit",
+                  "dart",
+                  "haskell",
+                  "nim",
+                  "lisp",
+                  "kit",
+                  "v",
+                  "sass",
+                  "scss"
+                ],
+                "description": "Language ID"
+              }
+            },
+            "required": [
+              "code",
+              "languageId"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-code-executor_execute_code",
+          "description": "Convert a time between time zones. Implementation audit rating: low.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Python code to execute"
+              },
+              "filename": {
+                "type": "string",
+                "description": "Optional: Name of the file to save the code (default: generated UUID)"
+              }
+            },
+            "required": [
+              "code"
+            ]
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 1.7465,
+  "status": "no_call",
+  "first_displayed_tool": null,
+  "first_tool": null,
+  "usage": {
+    "completion_tokens": 169,
+    "prompt_tokens": 824,
+    "total_tokens": 993
+  },
+  "finish_reason": "stop",
+  "response": {
+    "id": "msg_011ChuebddRFoJaGRg7utApZ",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "02:10 in Etc/UTC is **07:55** in Asia/Kathmandu. Nepal Time is UTC+05:45 all year, with no daylight saving. I worked this out by hand and didn't run any code."
+        }
+      }
+    ],
+    "created": 1796978898,
+    "model": "claude-sonnet-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 169,
+      "prompt_tokens": 824,
+      "total_tokens": 993
+    }
+  }
+}

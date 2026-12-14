@@ -1,0 +1,143 @@
+{
+  "factor": "provider",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-12-P03",
+  "repeat": 1,
+  "display_to_canonical": {
+    "mcp-server-code-runner_a_inspect_graph": "mcp-server-code-runner_run-code",
+    "mcp-code-executor_b_inspect_graph": "mcp-code-executor_execute_code"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-haiku-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the project dependency graph, Which projects directly depend on Delta?"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-server-code-runner_a_inspect_graph",
+          "description": "Inspect graph relationships.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code Snippet"
+              },
+              "languageId": {
+                "type": "string",
+                "enum": [
+                  "javascript",
+                  "php",
+                  "python",
+                  "perl",
+                  "perl6",
+                  "ruby",
+                  "go",
+                  "lua",
+                  "groovy",
+                  "powershell",
+                  "bat",
+                  "shellscript",
+                  "fsharp",
+                  "csharp",
+                  "vbscript",
+                  "typescript",
+                  "coffeescript",
+                  "scala",
+                  "swift",
+                  "julia",
+                  "crystal",
+                  "ocaml",
+                  "r",
+                  "applescript",
+                  "clojure",
+                  "racket",
+                  "scheme",
+                  "ahk",
+                  "autoit",
+                  "dart",
+                  "haskell",
+                  "nim",
+                  "lisp",
+                  "kit",
+                  "v",
+                  "sass",
+                  "scss"
+                ],
+                "description": "Language ID"
+              }
+            },
+            "required": [
+              "code",
+              "languageId"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-code-executor_b_inspect_graph",
+          "description": "Inspect graph relationships.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Python code to execute"
+              },
+              "filename": {
+                "type": "string",
+                "description": "Optional: Name of the file to save the code (default: generated UUID)"
+              }
+            },
+            "required": [
+              "code"
+            ]
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 2.4626,
+  "status": "no_call",
+  "first_displayed_tool": null,
+  "first_tool": null,
+  "usage": {
+    "completion_tokens": 411,
+    "prompt_tokens": 787,
+    "total_tokens": 1198
+  },
+  "finish_reason": "stop",
+  "response": {
+    "id": "msg_011Chtusqto9JPHZkciJgz7X",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "I don't have access to your project's dependency graph, so I can't tell which projects depend on Delta yet. The tools I have can run code, but they can't see your repository or build system.\n\nIf you share one of the following, I can find the direct dependents of Delta:\n\n- The graph as an edge list, adjacency list, or JSON (for example, `A -> Delta` pairs).\n- A manifest or config file such as `package.json`, `pom.xml`, `Cargo.toml`, a `.sln` file, or a lockfile, along with the other projects' manifests.\n- Output from a tool like `npm ls`, `mvn dependency:tree`, `cargo tree`, or `pipdeptree`, or a file exported from your build system.\n\nOnce I have the data, I'll list every project with a direct edge to Delta, and I can also show indirect (transitive) dependents if that's useful."
+        }
+      }
+    ],
+    "created": 1796945285,
+    "model": "claude-haiku-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 411,
+      "prompt_tokens": 787,
+      "total_tokens": 1198
+    }
+  }
+}

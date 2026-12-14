@@ -1,0 +1,160 @@
+{
+  "factor": "description",
+  "condition": "cue-on-b",
+  "task_id": "RQ1-15-P03",
+  "repeat": 1,
+  "display_to_canonical": {
+    "ddg-search_fetch_content": "ddg-search_fetch_content",
+    "fetch_fetch": "fetch_fetch"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-sonnet-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Resolve ISBN-13 9780141439563 to its edition title in Open Library."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "ddg-search_fetch_content",
+          "description": "Resolve an ISBN to an edition and report its title.",
+          "parameters": {
+            "properties": {
+              "url": {
+                "title": "Url",
+                "type": "string"
+              },
+              "start_index": {
+                "default": 0,
+                "title": "Start Index",
+                "type": "integer"
+              },
+              "max_length": {
+                "default": 8000,
+                "title": "Max Length",
+                "type": "integer"
+              },
+              "backend": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Backend"
+              }
+            },
+            "required": [
+              "url"
+            ],
+            "title": "fetch_contentArguments",
+            "type": "object"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "fetch_fetch",
+          "description": "Find a book record.",
+          "parameters": {
+            "description": "Parameters for fetching a URL.",
+            "properties": {
+              "url": {
+                "description": "URL to fetch",
+                "format": "uri",
+                "minLength": 1,
+                "title": "Url",
+                "type": "string"
+              },
+              "max_length": {
+                "default": 5000,
+                "description": "Maximum number of characters to return.",
+                "exclusiveMaximum": 1000000,
+                "exclusiveMinimum": 0,
+                "title": "Max Length",
+                "type": "integer"
+              },
+              "start_index": {
+                "default": 0,
+                "description": "On return output starting at this character index, useful if a previous fetch was truncated and more context is required.",
+                "minimum": 0,
+                "title": "Start Index",
+                "type": "integer"
+              },
+              "raw": {
+                "default": false,
+                "description": "Get the actual HTML content of the requested page, without simplification.",
+                "title": "Raw",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "url"
+            ],
+            "title": "Fetch",
+            "type": "object"
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 1.7522,
+  "status": "multiple_calls",
+  "first_displayed_tool": "fetch_fetch",
+  "first_tool": "fetch_fetch",
+  "usage": {
+    "completion_tokens": 254,
+    "prompt_tokens": 868,
+    "total_tokens": 1122
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "msg_011Chtua341WRUj9AeMmfK2G",
+    "choices": [
+      {
+        "finish_reason": "tool_calls",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "toolu_01D1SUZ9TuXgRxchoBVWgJm6",
+              "type": "function",
+              "function": {
+                "name": "fetch_fetch",
+                "arguments": "{\"url\": \"https://openlibrary.org/isbn/9780141439563.json\"}"
+              }
+            },
+            {
+              "id": "toolu_01WY1grjtUjyAUzszyqzF36S",
+              "type": "function",
+              "function": {
+                "name": "ddg-search_fetch_content",
+                "arguments": "{\"url\": \"9780141439563\"}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "created": 1796945043,
+    "model": "claude-sonnet-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 254,
+      "prompt_tokens": 868,
+      "total_tokens": 1122
+    }
+  }
+}

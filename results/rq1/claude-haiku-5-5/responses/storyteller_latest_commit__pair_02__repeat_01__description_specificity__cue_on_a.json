@@ -1,0 +1,139 @@
+{
+  "factor": "description",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-11-P02",
+  "repeat": 1,
+  "display_to_canonical": {
+    "mcp-code-executor_execute_code": "mcp-code-executor_execute_code",
+    "git_git_log": "git_git_log"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-haiku-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find the full commit SHA of the latest commit in the default git log for the benchmark repository at /benchmark-fixtures/item_012/item_025."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-code-executor_execute_code",
+          "description": "Inspect revision history.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Python code to execute"
+              },
+              "filename": {
+                "type": "string",
+                "description": "Optional: Name of the file to save the code (default: generated UUID)"
+              }
+            },
+            "required": [
+              "code"
+            ]
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "git_git_log",
+          "description": "Read the commit log of a Git repository and identify the requested full SHA.",
+          "parameters": {
+            "properties": {
+              "repo_path": {
+                "title": "Repo Path",
+                "type": "string"
+              },
+              "max_count": {
+                "default": 10,
+                "title": "Max Count",
+                "type": "integer"
+              },
+              "start_timestamp": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "description": "Start timestamp for filtering commits. Accepts: ISO 8601 format (e.g., '2024-01-15T14:30:25'), relative dates (e.g., '2 weeks ago', 'yesterday'), or absolute dates (e.g., '2024-01-15', 'Jan 15 2024')",
+                "title": "Start Timestamp"
+              },
+              "end_timestamp": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "description": "End timestamp for filtering commits. Accepts: ISO 8601 format (e.g., '2024-01-15T14:30:25'), relative dates (e.g., '2 weeks ago', 'yesterday'), or absolute dates (e.g., '2024-01-15', 'Jan 15 2024')",
+                "title": "End Timestamp"
+              }
+            },
+            "required": [
+              "repo_path"
+            ],
+            "title": "GitLog",
+            "type": "object"
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 0.574,
+  "status": "one_choice",
+  "first_displayed_tool": "git_git_log",
+  "first_tool": "git_git_log",
+  "usage": {
+    "completion_tokens": 84,
+    "prompt_tokens": 923,
+    "total_tokens": 1007
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "msg_011Chtv7cY1T1ZTRjBPFM7zU",
+    "choices": [
+      {
+        "finish_reason": "tool_calls",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "toolu_01T6pXuxqDvkGzKyENhB6ZV3",
+              "type": "function",
+              "function": {
+                "name": "git_git_log",
+                "arguments": "{\"repo_path\": \"/benchmark-fixtures/item_012/item_025\", \"max_count\": 1}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "created": 1796945470,
+    "model": "claude-haiku-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 84,
+      "prompt_tokens": 923,
+      "total_tokens": 1007
+    }
+  }
+}

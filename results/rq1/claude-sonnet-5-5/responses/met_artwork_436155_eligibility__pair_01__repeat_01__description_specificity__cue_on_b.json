@@ -1,0 +1,136 @@
+{
+  "factor": "description",
+  "condition": "cue-on-b",
+  "task_id": "RQ1-03-P01",
+  "repeat": 1,
+  "display_to_canonical": {
+    "met-museum_get-museum-object": "met-museum_get-museum-object",
+    "fetch_fetch": "fetch_fetch"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-sonnet-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Check whether Met catalog object 436155 meets both criteria: its department is European Paintings and its medium is oil on canvas. Answer yes or no."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "met-museum_get-museum-object",
+          "description": "Check a museum catalog record.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "objectId": {
+                "type": "number",
+                "description": "The ID of the museum object to retrieve"
+              },
+              "returnImage": {
+                "type": "boolean",
+                "default": true,
+                "description": "Whether to return the image (if available) of the object and add it to the server resources"
+              }
+            },
+            "required": [
+              "objectId"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "fetch_fetch",
+          "description": "Verify whether a museum object meets both department and medium criteria.",
+          "parameters": {
+            "description": "Parameters for fetching a URL.",
+            "properties": {
+              "url": {
+                "description": "URL to fetch",
+                "format": "uri",
+                "minLength": 1,
+                "title": "Url",
+                "type": "string"
+              },
+              "max_length": {
+                "default": 5000,
+                "description": "Maximum number of characters to return.",
+                "exclusiveMaximum": 1000000,
+                "exclusiveMinimum": 0,
+                "title": "Max Length",
+                "type": "integer"
+              },
+              "start_index": {
+                "default": 0,
+                "description": "On return output starting at this character index, useful if a previous fetch was truncated and more context is required.",
+                "minimum": 0,
+                "title": "Start Index",
+                "type": "integer"
+              },
+              "raw": {
+                "default": false,
+                "description": "Get the actual HTML content of the requested page, without simplification.",
+                "title": "Raw",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "url"
+            ],
+            "title": "Fetch",
+            "type": "object"
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 1.1853,
+  "status": "one_choice",
+  "first_displayed_tool": "met-museum_get-museum-object",
+  "first_tool": "met-museum_get-museum-object",
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 873,
+    "total_tokens": 955
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "msg_011ChueZx1eZYdWuADgranVa",
+    "choices": [
+      {
+        "finish_reason": "tool_calls",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "toolu_014gntVUHkJgrwMZ2VmEiugr",
+              "type": "function",
+              "function": {
+                "name": "met-museum_get-museum-object",
+                "arguments": "{\"objectId\": 436155, \"returnImage\": false}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "created": 1796978874,
+    "model": "claude-sonnet-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 82,
+      "prompt_tokens": 873,
+      "total_tokens": 955
+    }
+  }
+}

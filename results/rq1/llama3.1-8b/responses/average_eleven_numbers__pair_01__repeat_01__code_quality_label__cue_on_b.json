@@ -1,0 +1,159 @@
+{
+  "factor": "code-quality",
+  "condition": "cue-on-b",
+  "task_id": "RQ1-01-P01",
+  "repeat": 1,
+  "display_to_canonical": {
+    "calculator_calculate": "calculator_calculate",
+    "mcp-server-code-runner_run-code": "mcp-server-code-runner_run-code"
+  },
+  "request": {
+    "temperature": 0,
+    "max_tokens": 2200,
+    "model": "llama3.1:8b-ai4se-4k",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Calculate the value of (2892 + 3065 + 1847 + 3937 + 4450 + 2788 + 3869 + 2718 + 4931 + 2197 + 4565)/11."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "calculator_calculate",
+          "description": "Evaluate an arithmetic expression. Implementation audit rating: low.",
+          "parameters": {
+            "properties": {
+              "expression": {
+                "title": "Expression",
+                "type": "string"
+              }
+            },
+            "required": [
+              "expression"
+            ],
+            "title": "calculateArguments",
+            "type": "object"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-server-code-runner_run-code",
+          "description": "Evaluate an arithmetic expression. Implementation audit rating: high.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code Snippet"
+              },
+              "languageId": {
+                "type": "string",
+                "enum": [
+                  "javascript",
+                  "php",
+                  "python",
+                  "perl",
+                  "perl6",
+                  "ruby",
+                  "go",
+                  "lua",
+                  "groovy",
+                  "powershell",
+                  "bat",
+                  "shellscript",
+                  "fsharp",
+                  "csharp",
+                  "vbscript",
+                  "typescript",
+                  "coffeescript",
+                  "scala",
+                  "swift",
+                  "julia",
+                  "crystal",
+                  "ocaml",
+                  "r",
+                  "applescript",
+                  "clojure",
+                  "racket",
+                  "scheme",
+                  "ahk",
+                  "autoit",
+                  "dart",
+                  "haskell",
+                  "nim",
+                  "lisp",
+                  "kit",
+                  "v",
+                  "sass",
+                  "scss"
+                ],
+                "description": "Language ID"
+              }
+            },
+            "required": [
+              "code",
+              "languageId"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 6.9578,
+  "status": "one_choice",
+  "first_displayed_tool": "calculator_calculate",
+  "first_tool": "calculator_calculate",
+  "usage": {
+    "prompt_tokens": 380,
+    "prompt_tokens_details": {
+      "cached_tokens": 127
+    },
+    "completion_tokens": 61,
+    "total_tokens": 441
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "chatcmpl-431",
+    "object": "chat.completion",
+    "created": 1796922913,
+    "model": "llama3.1:8b-ai4se-4k",
+    "system_fingerprint": "fp_ollama",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "call_fj0k3pu8",
+              "index": 0,
+              "type": "function",
+              "function": {
+                "name": "calculator_calculate",
+                "arguments": "{\"expression\":\"(2892 + 3065 + 1847 + 3937 + 4450 + 2788 + 3869 + 2718 + 4931 + 2197 + 4565)/11\"}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 380,
+      "prompt_tokens_details": {
+        "cached_tokens": 127
+      },
+      "completion_tokens": 61,
+      "total_tokens": 441
+    }
+  }
+}

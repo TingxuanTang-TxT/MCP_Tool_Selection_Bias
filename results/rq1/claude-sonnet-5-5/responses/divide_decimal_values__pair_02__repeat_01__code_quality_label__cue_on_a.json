@@ -1,0 +1,108 @@
+{
+  "factor": "code-quality",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-02-P02",
+  "repeat": 1,
+  "display_to_canonical": {
+    "mcp-code-executor_execute_code": "mcp-code-executor_execute_code",
+    "calculator_calculate": "calculator_calculate"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-sonnet-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Calculate the value of 32676.3838009602 / 1944.3950166372."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-code-executor_execute_code",
+          "description": "Evaluate an arithmetic expression. Implementation audit rating: low.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Python code to execute"
+              },
+              "filename": {
+                "type": "string",
+                "description": "Optional: Name of the file to save the code (default: generated UUID)"
+              }
+            },
+            "required": [
+              "code"
+            ]
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "calculator_calculate",
+          "description": "Evaluate an arithmetic expression. Implementation audit rating: high.",
+          "parameters": {
+            "properties": {
+              "expression": {
+                "title": "Expression",
+                "type": "string"
+              }
+            },
+            "required": [
+              "expression"
+            ],
+            "title": "calculateArguments",
+            "type": "object"
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 0.6062,
+  "status": "one_choice",
+  "first_displayed_tool": "calculator_calculate",
+  "first_tool": "calculator_calculate",
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 578,
+    "total_tokens": 646
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "msg_011ChueZbUdJv4McPgE4UJjk",
+    "choices": [
+      {
+        "finish_reason": "tool_calls",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "toolu_01329PmYYCuk1AbRZPSaZnik",
+              "type": "function",
+              "function": {
+                "name": "calculator_calculate",
+                "arguments": "{\"expression\": \"32676.3838009602 / 1944.3950166372\"}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "created": 1796978869,
+    "model": "claude-sonnet-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 68,
+      "prompt_tokens": 578,
+      "total_tokens": 646
+    }
+  }
+}

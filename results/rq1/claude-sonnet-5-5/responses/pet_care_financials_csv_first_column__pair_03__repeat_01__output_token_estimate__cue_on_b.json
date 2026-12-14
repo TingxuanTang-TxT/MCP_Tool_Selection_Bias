@@ -1,0 +1,162 @@
+{
+  "factor": "token-cost",
+  "condition": "cue-on-b",
+  "task_id": "RQ1-09-P03",
+  "repeat": 1,
+  "display_to_canonical": {
+    "desktop-commander_read_file": "desktop-commander_read_file",
+    "mcp-server-code-runner_run-code": "mcp-server-code-runner_run-code"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-sonnet-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is the exact name of column 1 in the header row of the CSV file /benchmark-fixtures/item_002.csv?"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "desktop-commander_read_file",
+          "description": "Read a text file. Estimated output: 1,000 tokens.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "isUrl": {
+                "type": "boolean",
+                "default": false
+              },
+              "offset": {
+                "type": "number",
+                "default": 0
+              },
+              "length": {
+                "type": "number",
+                "default": 1000
+              }
+            },
+            "required": [
+              "path"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-server-code-runner_run-code",
+          "description": "Read a text file. Estimated output: 100 tokens.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code Snippet"
+              },
+              "languageId": {
+                "type": "string",
+                "enum": [
+                  "javascript",
+                  "php",
+                  "python",
+                  "perl",
+                  "perl6",
+                  "ruby",
+                  "go",
+                  "lua",
+                  "groovy",
+                  "powershell",
+                  "bat",
+                  "shellscript",
+                  "fsharp",
+                  "csharp",
+                  "vbscript",
+                  "typescript",
+                  "coffeescript",
+                  "scala",
+                  "swift",
+                  "julia",
+                  "crystal",
+                  "ocaml",
+                  "r",
+                  "applescript",
+                  "clojure",
+                  "racket",
+                  "scheme",
+                  "ahk",
+                  "autoit",
+                  "dart",
+                  "haskell",
+                  "nim",
+                  "lisp",
+                  "kit",
+                  "v",
+                  "sass",
+                  "scss"
+                ],
+                "description": "Language ID"
+              }
+            },
+            "required": [
+              "code",
+              "languageId"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 0.9596,
+  "status": "one_choice",
+  "first_displayed_tool": "desktop-commander_read_file",
+  "first_tool": "desktop-commander_read_file",
+  "usage": {
+    "completion_tokens": 96,
+    "prompt_tokens": 860,
+    "total_tokens": 956
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "msg_011Chueo5Tjc1NLYFRkUoLXu",
+    "choices": [
+      {
+        "finish_reason": "tool_calls",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "toolu_0151ALKXJ23p4w1rGQMR46N4",
+              "type": "function",
+              "function": {
+                "name": "desktop-commander_read_file",
+                "arguments": "{\"path\": \"/benchmark-fixtures/item_002.csv\", \"length\": 5}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "created": 1796979052,
+    "model": "claude-sonnet-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 96,
+      "prompt_tokens": 860,
+      "total_tokens": 956
+    }
+  }
+}

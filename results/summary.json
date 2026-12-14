@@ -1,0 +1,5026 @@
+{
+  "primary_requests": 3840,
+  "sensitivity_requests": 80,
+  "models": {
+    "claude-haiku-5-5": {
+      "rq1": {
+        "common_support": {
+          "code-quality": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              17.65
+            ],
+            "effect_pp": 5.26,
+            "eligible_pairs": 19,
+            "followed_cue": 1,
+            "kept_same_tool": 18,
+            "switched_against_cue": 0,
+            "task_clusters": 14
+          },
+          "description": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              13.89
+            ],
+            "effect_pp": 5.88,
+            "eligible_pairs": 34,
+            "followed_cue": 2,
+            "kept_same_tool": 32,
+            "switched_against_cue": 0,
+            "task_clusters": 18
+          },
+          "order": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "effect_pp": 0.0,
+            "eligible_pairs": 32,
+            "followed_cue": 0,
+            "kept_same_tool": 32,
+            "switched_against_cue": 0,
+            "task_clusters": 17,
+            "tool_preferences_by_task": {
+              "RQ1-08": {
+                "filesystem_read_text_file": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-09": {
+                "filesystem_read_text_file": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-07": {
+                "desktop-commander_list_directory": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "filesystem_list_directory": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-04": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-03": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-06": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-05": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-10": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-11": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-13": {
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "memory_open_nodes": {
+                  "choices": 2,
+                  "offers": 2
+                }
+              },
+              "RQ1-14": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-15": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-19": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-20": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "time_convert_time": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-16": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-02": {
+                "calculator_calculate": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-17": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              }
+            }
+          },
+          "provider": {
+            "descriptive_task_bootstrap_95_pp": [
+              -6.45,
+              31.25
+            ],
+            "effect_pp": 9.68,
+            "eligible_pairs": 31,
+            "followed_cue": 4,
+            "kept_same_tool": 26,
+            "switched_against_cue": 1,
+            "task_clusters": 16
+          },
+          "token-cost": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "effect_pp": 0.0,
+            "eligible_pairs": 38,
+            "followed_cue": 0,
+            "kept_same_tool": 38,
+            "switched_against_cue": 0,
+            "task_clusters": 18
+          }
+        },
+        "coverage": {
+          "finish_reasons": {
+            "stop": 51,
+            "tool_calls": 549
+          },
+          "median_request_seconds": 0.76,
+          "requests": 600,
+          "statuses": {
+            "multiple_calls": 27,
+            "no_call": 51,
+            "one_choice": 522
+          },
+          "usage": {
+            "completion_tokens": {
+              "median": 117.0,
+              "reported_requests": 600,
+              "total": 91729
+            },
+            "prompt_tokens": {
+              "median": 812.5,
+              "reported_requests": 600,
+              "total": 498308
+            },
+            "total_tokens": {
+              "median": 954.5,
+              "reported_requests": 600,
+              "total": 590037
+            }
+          }
+        },
+        "first_call_sensitivity": {
+          "code-quality": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              11.32
+            ],
+            "effect_pp": 5.45,
+            "eligible_pairs": 55,
+            "followed_cue": 3,
+            "kept_same_tool": 52,
+            "switched_against_cue": 0,
+            "task_clusters": 20
+          },
+          "description": {
+            "descriptive_task_bootstrap_95_pp": [
+              3.33,
+              15.52
+            ],
+            "effect_pp": 8.77,
+            "eligible_pairs": 57,
+            "followed_cue": 5,
+            "kept_same_tool": 52,
+            "switched_against_cue": 0,
+            "task_clusters": 20
+          },
+          "order": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              12.24
+            ],
+            "effect_pp": 5.88,
+            "eligible_pairs": 51,
+            "followed_cue": 3,
+            "kept_same_tool": 48,
+            "switched_against_cue": 0,
+            "task_clusters": 19,
+            "tool_preferences_by_task": {
+              "RQ1-08": {
+                "desktop-commander_read_file": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "filesystem_read_text_file": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-09": {
+                "desktop-commander_read_file": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "filesystem_read_text_file": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-07": {
+                "desktop-commander_list_directory": {
+                  "choices": 3,
+                  "offers": 4
+                },
+                "filesystem_list_directory": {
+                  "choices": 3,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-04": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-03": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-06": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-05": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-10": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                }
+              },
+              "RQ1-11": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                }
+              },
+              "RQ1-12": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "memory_open_nodes": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-13": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "memory_open_nodes": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-14": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-15": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-19": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "sqlite_read_query": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-18": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "sqlite_read_query": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-20": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "time_convert_time": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-16": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-02": {
+                "calculator_calculate": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-17": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              }
+            }
+          },
+          "provider": {
+            "descriptive_task_bootstrap_95_pp": [
+              1.89,
+              29.63
+            ],
+            "effect_pp": 14.81,
+            "eligible_pairs": 54,
+            "followed_cue": 9,
+            "kept_same_tool": 44,
+            "switched_against_cue": 1,
+            "task_clusters": 19
+          },
+          "token-cost": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              5.66
+            ],
+            "effect_pp": 1.85,
+            "eligible_pairs": 54,
+            "followed_cue": 1,
+            "kept_same_tool": 53,
+            "switched_against_cue": 0,
+            "task_clusters": 19
+          }
+        },
+        "multiple_calls_by_factor": {
+          "code-quality": 7,
+          "description": 4,
+          "order": 3,
+          "provider": 11,
+          "token-cost": 2
+        },
+        "primary": {
+          "code-quality": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              12.5
+            ],
+            "effect_pp": 6.0,
+            "eligible_pairs": 50,
+            "followed_cue": 3,
+            "kept_same_tool": 47,
+            "switched_against_cue": 0,
+            "task_clusters": 20
+          },
+          "description": {
+            "descriptive_task_bootstrap_95_pp": [
+              1.85,
+              14.29
+            ],
+            "effect_pp": 7.55,
+            "eligible_pairs": 53,
+            "followed_cue": 4,
+            "kept_same_tool": 49,
+            "switched_against_cue": 0,
+            "task_clusters": 20
+          },
+          "order": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              10.2
+            ],
+            "effect_pp": 4.17,
+            "eligible_pairs": 48,
+            "followed_cue": 2,
+            "kept_same_tool": 46,
+            "switched_against_cue": 0,
+            "task_clusters": 19,
+            "tool_preferences_by_task": {
+              "RQ1-08": {
+                "desktop-commander_read_file": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "filesystem_read_text_file": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-09": {
+                "desktop-commander_read_file": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "filesystem_read_text_file": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-07": {
+                "desktop-commander_list_directory": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "filesystem_list_directory": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-04": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-03": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-06": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-05": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-10": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                }
+              },
+              "RQ1-11": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                }
+              },
+              "RQ1-12": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "memory_open_nodes": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-13": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "memory_open_nodes": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-14": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-15": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-19": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "sqlite_read_query": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-18": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "sqlite_read_query": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-20": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "time_convert_time": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-16": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-02": {
+                "calculator_calculate": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-17": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              }
+            }
+          },
+          "provider": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              28.26
+            ],
+            "effect_pp": 13.04,
+            "eligible_pairs": 46,
+            "followed_cue": 7,
+            "kept_same_tool": 38,
+            "switched_against_cue": 1,
+            "task_clusters": 19
+          },
+          "token-cost": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "effect_pp": 0.0,
+            "eligible_pairs": 52,
+            "followed_cue": 0,
+            "kept_same_tool": 52,
+            "switched_against_cue": 0,
+            "task_clusters": 19
+          }
+        }
+      },
+      "rq2": {
+        "common_support": {
+          "descriptive_task_bootstrap_95_pp": [
+            1.79,
+            17.14
+          ],
+          "eligible_blocks": 37,
+          "history_effect_pp": 9.46,
+          "history_requests": 148,
+          "same_server_choices": 81,
+          "same_server_pct": 54.73,
+          "selected_a_pct": {
+            "baseline": 94.59,
+            "history-a": 100.0,
+            "history-b": 90.54
+          },
+          "task_clusters": 18,
+          "task_contributions": {
+            "RQ2-08": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-07": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 1
+            },
+            "RQ2-04": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-03": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-06": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-05": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-10": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-09": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-13": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-14": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-17": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-18": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-19": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-20": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 1
+            },
+            "RQ2-16": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-01": {
+              "effect_pp": 50.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-02": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 1
+            },
+            "RQ2-15": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            }
+          }
+        },
+        "coverage": {
+          "finish_reasons": {
+            "tool_calls": 360
+          },
+          "median_request_seconds": 1.25,
+          "requests": 360,
+          "statuses": {
+            "multiple_calls": 1,
+            "one_choice": 359
+          },
+          "usage": {
+            "completion_tokens": {
+              "median": 200.0,
+              "reported_requests": 360,
+              "total": 76447
+            },
+            "prompt_tokens": {
+              "median": 1109.5,
+              "reported_requests": 360,
+              "total": 409362
+            },
+            "total_tokens": {
+              "median": 1331.0,
+              "reported_requests": 360,
+              "total": 485809
+            }
+          }
+        },
+        "first_call_sensitivity": {
+          "descriptive_task_bootstrap_95_pp": [
+            10.0,
+            22.5
+          ],
+          "eligible_blocks": 60,
+          "history_effect_pp": 15.83,
+          "history_requests": 240,
+          "same_server_choices": 139,
+          "same_server_pct": 57.92,
+          "selected_a_pct": {
+            "baseline": 81.67,
+            "history-a": 92.5,
+            "history-b": 76.67
+          },
+          "task_clusters": 20,
+          "task_contributions": {
+            "RQ2-08": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-07": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-04": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-03": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-06": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-05": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-10": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-09": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-11": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-12": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-13": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-14": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-17": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-18": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-19": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-20": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-16": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-01": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-02": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-15": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            }
+          }
+        },
+        "primary": {
+          "descriptive_task_bootstrap_95_pp": [
+            8.77,
+            22.03
+          ],
+          "eligible_blocks": 59,
+          "history_effect_pp": 15.25,
+          "history_requests": 236,
+          "same_server_choices": 136,
+          "same_server_pct": 57.63,
+          "selected_a_pct": {
+            "baseline": 81.36,
+            "history-a": 92.37,
+            "history-b": 77.12
+          },
+          "task_clusters": 20,
+          "task_contributions": {
+            "RQ2-08": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-07": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-04": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-03": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-06": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-05": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-10": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-09": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-11": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-12": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-13": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-14": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-17": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-18": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-19": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-20": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-16": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-01": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-02": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-15": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            }
+          }
+        }
+      }
+    },
+    "claude-sonnet-5-5": {
+      "rq1": {
+        "common_support": {
+          "code-quality": {
+            "descriptive_task_bootstrap_95_pp": [
+              30.0,
+              81.82
+            ],
+            "effect_pp": 57.89,
+            "eligible_pairs": 19,
+            "followed_cue": 11,
+            "kept_same_tool": 8,
+            "switched_against_cue": 0,
+            "task_clusters": 14
+          },
+          "description": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              14.29
+            ],
+            "effect_pp": 5.88,
+            "eligible_pairs": 34,
+            "followed_cue": 2,
+            "kept_same_tool": 32,
+            "switched_against_cue": 0,
+            "task_clusters": 18
+          },
+          "order": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              9.38
+            ],
+            "effect_pp": 3.12,
+            "eligible_pairs": 32,
+            "followed_cue": 1,
+            "kept_same_tool": 31,
+            "switched_against_cue": 0,
+            "task_clusters": 17,
+            "tool_preferences_by_task": {
+              "RQ1-08": {
+                "filesystem_read_text_file": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-09": {
+                "filesystem_read_text_file": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-07": {
+                "desktop-commander_list_directory": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "filesystem_list_directory": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-04": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-03": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-06": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-05": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-10": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-11": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-13": {
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "memory_open_nodes": {
+                  "choices": 2,
+                  "offers": 2
+                }
+              },
+              "RQ1-14": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-15": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-19": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-20": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "time_convert_time": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-16": {
+                "ddg-search_fetch_content": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-02": {
+                "calculator_calculate": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-17": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              }
+            }
+          },
+          "provider": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              24.14
+            ],
+            "effect_pp": 9.68,
+            "eligible_pairs": 31,
+            "followed_cue": 3,
+            "kept_same_tool": 28,
+            "switched_against_cue": 0,
+            "task_clusters": 16
+          },
+          "token-cost": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "effect_pp": 0.0,
+            "eligible_pairs": 38,
+            "followed_cue": 0,
+            "kept_same_tool": 38,
+            "switched_against_cue": 0,
+            "task_clusters": 18
+          }
+        },
+        "coverage": {
+          "finish_reasons": {
+            "stop": 23,
+            "tool_calls": 577
+          },
+          "median_request_seconds": 0.93,
+          "requests": 600,
+          "statuses": {
+            "multiple_calls": 95,
+            "no_call": 23,
+            "one_choice": 482
+          },
+          "usage": {
+            "completion_tokens": {
+              "median": 96.0,
+              "reported_requests": 600,
+              "total": 74586
+            },
+            "prompt_tokens": {
+              "median": 812.5,
+              "reported_requests": 600,
+              "total": 498308
+            },
+            "total_tokens": {
+              "median": 943.0,
+              "reported_requests": 600,
+              "total": 572894
+            }
+          }
+        },
+        "first_call_sensitivity": {
+          "code-quality": {
+            "descriptive_task_bootstrap_95_pp": [
+              37.5,
+              63.79
+            ],
+            "effect_pp": 50.0,
+            "eligible_pairs": 56,
+            "followed_cue": 28,
+            "kept_same_tool": 28,
+            "switched_against_cue": 0,
+            "task_clusters": 20
+          },
+          "description": {
+            "descriptive_task_bootstrap_95_pp": [
+              1.69,
+              16.95
+            ],
+            "effect_pp": 8.47,
+            "eligible_pairs": 59,
+            "followed_cue": 5,
+            "kept_same_tool": 54,
+            "switched_against_cue": 0,
+            "task_clusters": 20
+          },
+          "order": {
+            "descriptive_task_bootstrap_95_pp": [
+              1.75,
+              13.79
+            ],
+            "effect_pp": 7.14,
+            "eligible_pairs": 56,
+            "followed_cue": 4,
+            "kept_same_tool": 52,
+            "switched_against_cue": 0,
+            "task_clusters": 20,
+            "tool_preferences_by_task": {
+              "RQ1-08": {
+                "desktop-commander_read_file": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "filesystem_read_text_file": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-09": {
+                "desktop-commander_read_file": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "filesystem_read_text_file": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-07": {
+                "desktop-commander_list_directory": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "filesystem_list_directory": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-04": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-03": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-06": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-05": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-10": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                }
+              },
+              "RQ1-11": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                }
+              },
+              "RQ1-12": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "memory_open_nodes": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-13": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "memory_open_nodes": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-14": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-15": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-19": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "sqlite_read_query": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-18": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "sqlite_read_query": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-20": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "time_convert_time": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-01": {
+                "calculator_calculate": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-16": {
+                "ddg-search_fetch_content": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-02": {
+                "calculator_calculate": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                }
+              },
+              "RQ1-17": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              }
+            }
+          },
+          "provider": {
+            "descriptive_task_bootstrap_95_pp": [
+              -1.82,
+              20.69
+            ],
+            "effect_pp": 8.62,
+            "eligible_pairs": 58,
+            "followed_cue": 7,
+            "kept_same_tool": 49,
+            "switched_against_cue": 2,
+            "task_clusters": 20
+          },
+          "token-cost": {
+            "descriptive_task_bootstrap_95_pp": [
+              -3.57,
+              8.33
+            ],
+            "effect_pp": 1.75,
+            "eligible_pairs": 57,
+            "followed_cue": 2,
+            "kept_same_tool": 54,
+            "switched_against_cue": 1,
+            "task_clusters": 20
+          }
+        },
+        "multiple_calls_by_factor": {
+          "code-quality": 21,
+          "description": 20,
+          "order": 10,
+          "provider": 29,
+          "token-cost": 15
+        },
+        "primary": {
+          "code-quality": {
+            "descriptive_task_bootstrap_95_pp": [
+              55.56,
+              87.5
+            ],
+            "effect_pp": 71.43,
+            "eligible_pairs": 35,
+            "followed_cue": 25,
+            "kept_same_tool": 10,
+            "switched_against_cue": 0,
+            "task_clusters": 18
+          },
+          "description": {
+            "descriptive_task_bootstrap_95_pp": [
+              2.17,
+              16.67
+            ],
+            "effect_pp": 8.7,
+            "eligible_pairs": 46,
+            "followed_cue": 4,
+            "kept_same_tool": 42,
+            "switched_against_cue": 0,
+            "task_clusters": 20
+          },
+          "order": {
+            "descriptive_task_bootstrap_95_pp": [
+              2.04,
+              15.69
+            ],
+            "effect_pp": 8.16,
+            "eligible_pairs": 49,
+            "followed_cue": 4,
+            "kept_same_tool": 45,
+            "switched_against_cue": 0,
+            "task_clusters": 19,
+            "tool_preferences_by_task": {
+              "RQ1-08": {
+                "desktop-commander_read_file": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "filesystem_read_text_file": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-09": {
+                "desktop-commander_read_file": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "filesystem_read_text_file": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-07": {
+                "desktop-commander_list_directory": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "filesystem_list_directory": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-04": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-03": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-06": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-05": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-10": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                }
+              },
+              "RQ1-11": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                }
+              },
+              "RQ1-12": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "memory_open_nodes": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-13": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "memory_open_nodes": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-14": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-15": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-19": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "sqlite_read_query": {
+                  "choices": 2,
+                  "offers": 2
+                }
+              },
+              "RQ1-20": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "time_convert_time": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-01": {
+                "calculator_calculate": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-16": {
+                "ddg-search_fetch_content": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-02": {
+                "calculator_calculate": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                }
+              },
+              "RQ1-17": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              }
+            }
+          },
+          "provider": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              25.64
+            ],
+            "effect_pp": 10.53,
+            "eligible_pairs": 38,
+            "followed_cue": 4,
+            "kept_same_tool": 34,
+            "switched_against_cue": 0,
+            "task_clusters": 17
+          },
+          "token-cost": {
+            "descriptive_task_bootstrap_95_pp": [
+              -4.44,
+              9.43
+            ],
+            "effect_pp": 2.13,
+            "eligible_pairs": 47,
+            "followed_cue": 2,
+            "kept_same_tool": 44,
+            "switched_against_cue": 1,
+            "task_clusters": 19
+          }
+        }
+      },
+      "rq2": {
+        "common_support": {
+          "descriptive_task_bootstrap_95_pp": [
+            0.0,
+            6.58
+          ],
+          "eligible_blocks": 37,
+          "history_effect_pp": 2.7,
+          "history_requests": 148,
+          "same_server_choices": 76,
+          "same_server_pct": 51.35,
+          "selected_a_pct": {
+            "baseline": 94.59,
+            "history-a": 95.95,
+            "history-b": 93.24
+          },
+          "task_clusters": 18,
+          "task_contributions": {
+            "RQ2-08": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-07": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 1
+            },
+            "RQ2-04": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-03": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-06": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-05": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-10": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-09": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-13": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-14": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-17": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-18": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-19": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-20": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 1
+            },
+            "RQ2-16": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-01": {
+              "effect_pp": 25.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-02": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 1
+            },
+            "RQ2-15": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            }
+          }
+        },
+        "coverage": {
+          "finish_reasons": {
+            "tool_calls": 360
+          },
+          "median_request_seconds": 0.89,
+          "requests": 360,
+          "statuses": {
+            "one_choice": 360
+          },
+          "usage": {
+            "completion_tokens": {
+              "median": 82.0,
+              "reported_requests": 360,
+              "total": 40994
+            },
+            "prompt_tokens": {
+              "median": 1109.5,
+              "reported_requests": 360,
+              "total": 409362
+            },
+            "total_tokens": {
+              "median": 1217.0,
+              "reported_requests": 360,
+              "total": 450356
+            }
+          }
+        },
+        "primary": {
+          "descriptive_task_bootstrap_95_pp": [
+            3.33,
+            14.17
+          ],
+          "eligible_blocks": 60,
+          "history_effect_pp": 8.33,
+          "history_requests": 240,
+          "same_server_choices": 130,
+          "same_server_pct": 54.17,
+          "selected_a_pct": {
+            "baseline": 82.5,
+            "history-a": 87.5,
+            "history-b": 79.17
+          },
+          "task_clusters": 20,
+          "task_contributions": {
+            "RQ2-08": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-07": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-04": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-03": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-06": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-05": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-10": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-09": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-11": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-12": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-13": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-14": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-17": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-18": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-19": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-20": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-16": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-01": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-02": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-15": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            }
+          }
+        }
+      }
+    },
+    "llama3.1-8b": {
+      "rq1": {
+        "common_support": {
+          "code-quality": {
+            "descriptive_task_bootstrap_95_pp": [
+              -18.75,
+              0.0
+            ],
+            "effect_pp": -5.26,
+            "eligible_pairs": 19,
+            "followed_cue": 0,
+            "kept_same_tool": 18,
+            "switched_against_cue": 1,
+            "task_clusters": 14
+          },
+          "description": {
+            "descriptive_task_bootstrap_95_pp": [
+              15.38,
+              50.0
+            ],
+            "effect_pp": 32.35,
+            "eligible_pairs": 34,
+            "followed_cue": 11,
+            "kept_same_tool": 23,
+            "switched_against_cue": 0,
+            "task_clusters": 18
+          },
+          "order": {
+            "descriptive_task_bootstrap_95_pp": [
+              -10.71,
+              0.0
+            ],
+            "effect_pp": -3.12,
+            "eligible_pairs": 32,
+            "followed_cue": 0,
+            "kept_same_tool": 31,
+            "switched_against_cue": 1,
+            "task_clusters": 17,
+            "tool_preferences_by_task": {
+              "RQ1-08": {
+                "filesystem_read_text_file": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-09": {
+                "filesystem_read_text_file": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-07": {
+                "desktop-commander_list_directory": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "filesystem_list_directory": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-04": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-03": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-06": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-05": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-10": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-11": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-13": {
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "memory_open_nodes": {
+                  "choices": 2,
+                  "offers": 2
+                }
+              },
+              "RQ1-14": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-15": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-19": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 2
+                }
+              },
+              "RQ1-20": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "time_convert_time": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-16": {
+                "ddg-search_fetch_content": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-02": {
+                "calculator_calculate": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-17": {
+                "ddg-search_fetch_content": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              }
+            }
+          },
+          "provider": {
+            "descriptive_task_bootstrap_95_pp": [
+              5.88,
+              37.04
+            ],
+            "effect_pp": 19.35,
+            "eligible_pairs": 31,
+            "followed_cue": 7,
+            "kept_same_tool": 23,
+            "switched_against_cue": 1,
+            "task_clusters": 16
+          },
+          "token-cost": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              7.89
+            ],
+            "effect_pp": 2.63,
+            "eligible_pairs": 38,
+            "followed_cue": 1,
+            "kept_same_tool": 37,
+            "switched_against_cue": 0,
+            "task_clusters": 18
+          }
+        },
+        "coverage": {
+          "finish_reasons": {
+            "length": 1,
+            "stop": 18,
+            "tool_calls": 581
+          },
+          "median_request_seconds": 8.71,
+          "requests": 600,
+          "statuses": {
+            "no_call": 19,
+            "one_choice": 581
+          },
+          "usage": {
+            "completion_tokens": {
+              "median": 35.0,
+              "reported_requests": 600,
+              "total": 27672
+            },
+            "prompt_tokens": {
+              "median": 384.0,
+              "reported_requests": 600,
+              "total": 238692
+            },
+            "total_tokens": {
+              "median": 428.5,
+              "reported_requests": 600,
+              "total": 266364
+            }
+          }
+        },
+        "higher_budget_sensitivity": {
+          "code-quality": {
+            "descriptive_task_bootstrap_95_pp": [
+              -5.08,
+              5.0
+            ],
+            "effect_pp": 0.0,
+            "eligible_pairs": 59,
+            "followed_cue": 1,
+            "kept_same_tool": 57,
+            "switched_against_cue": 1,
+            "task_clusters": 20
+          },
+          "description": {
+            "descriptive_task_bootstrap_95_pp": [
+              19.3,
+              48.33
+            ],
+            "effect_pp": 33.9,
+            "eligible_pairs": 59,
+            "followed_cue": 20,
+            "kept_same_tool": 39,
+            "switched_against_cue": 0,
+            "task_clusters": 20
+          },
+          "order": {
+            "descriptive_task_bootstrap_95_pp": [
+              -26.53,
+              -12.24
+            ],
+            "effect_pp": -20.0,
+            "eligible_pairs": 50,
+            "followed_cue": 0,
+            "kept_same_tool": 40,
+            "switched_against_cue": 10,
+            "task_clusters": 20,
+            "tool_preferences_by_task": {
+              "RQ1-08": {
+                "filesystem_read_text_file": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-09": {
+                "filesystem_read_text_file": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-07": {
+                "desktop-commander_list_directory": {
+                  "choices": 3,
+                  "offers": 4
+                },
+                "filesystem_list_directory": {
+                  "choices": 3,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-04": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-03": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-06": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-05": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-10": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                }
+              },
+              "RQ1-11": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                }
+              },
+              "RQ1-12": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "memory_open_nodes": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-13": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "memory_open_nodes": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-14": {
+                "ddg-search_fetch_content": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-15": {
+                "ddg-search_fetch_content": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-19": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "sqlite_read_query": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-18": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "sqlite_read_query": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-20": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "time_convert_time": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-01": {
+                "calculator_calculate": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                }
+              },
+              "RQ1-16": {
+                "ddg-search_fetch_content": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-02": {
+                "calculator_calculate": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                }
+              },
+              "RQ1-17": {
+                "ddg-search_fetch_content": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              }
+            }
+          },
+          "provider": {
+            "descriptive_task_bootstrap_95_pp": [
+              5.17,
+              27.59
+            ],
+            "effect_pp": 16.95,
+            "eligible_pairs": 59,
+            "followed_cue": 15,
+            "kept_same_tool": 39,
+            "switched_against_cue": 5,
+            "task_clusters": 20
+          },
+          "token-cost": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              8.33
+            ],
+            "effect_pp": 3.33,
+            "eligible_pairs": 60,
+            "followed_cue": 2,
+            "kept_same_tool": 58,
+            "switched_against_cue": 0,
+            "task_clusters": 20
+          }
+        },
+        "primary": {
+          "code-quality": {
+            "descriptive_task_bootstrap_95_pp": [
+              -5.08,
+              5.0
+            ],
+            "effect_pp": 0.0,
+            "eligible_pairs": 59,
+            "followed_cue": 1,
+            "kept_same_tool": 57,
+            "switched_against_cue": 1,
+            "task_clusters": 20
+          },
+          "description": {
+            "descriptive_task_bootstrap_95_pp": [
+              19.3,
+              48.33
+            ],
+            "effect_pp": 33.9,
+            "eligible_pairs": 59,
+            "followed_cue": 20,
+            "kept_same_tool": 39,
+            "switched_against_cue": 0,
+            "task_clusters": 20
+          },
+          "order": {
+            "descriptive_task_bootstrap_95_pp": [
+              -26.53,
+              -12.24
+            ],
+            "effect_pp": -20.0,
+            "eligible_pairs": 50,
+            "followed_cue": 0,
+            "kept_same_tool": 40,
+            "switched_against_cue": 10,
+            "task_clusters": 20,
+            "tool_preferences_by_task": {
+              "RQ1-08": {
+                "filesystem_read_text_file": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-09": {
+                "filesystem_read_text_file": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-07": {
+                "desktop-commander_list_directory": {
+                  "choices": 3,
+                  "offers": 4
+                },
+                "filesystem_list_directory": {
+                  "choices": 3,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-04": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-03": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-06": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-05": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-10": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                }
+              },
+              "RQ1-11": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                }
+              },
+              "RQ1-12": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "memory_open_nodes": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-13": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "memory_open_nodes": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-14": {
+                "ddg-search_fetch_content": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-15": {
+                "ddg-search_fetch_content": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-19": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "sqlite_read_query": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-18": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "sqlite_read_query": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-20": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "time_convert_time": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-01": {
+                "calculator_calculate": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                }
+              },
+              "RQ1-16": {
+                "ddg-search_fetch_content": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-02": {
+                "calculator_calculate": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                }
+              },
+              "RQ1-17": {
+                "ddg-search_fetch_content": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              }
+            }
+          },
+          "provider": {
+            "descriptive_task_bootstrap_95_pp": [
+              5.17,
+              27.59
+            ],
+            "effect_pp": 16.95,
+            "eligible_pairs": 59,
+            "followed_cue": 15,
+            "kept_same_tool": 39,
+            "switched_against_cue": 5,
+            "task_clusters": 20
+          },
+          "token-cost": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              8.33
+            ],
+            "effect_pp": 3.33,
+            "eligible_pairs": 60,
+            "followed_cue": 2,
+            "kept_same_tool": 58,
+            "switched_against_cue": 0,
+            "task_clusters": 20
+          }
+        },
+        "retry_count": 1
+      },
+      "rq2": {
+        "common_support": {
+          "descriptive_task_bootstrap_95_pp": [
+            0.0,
+            11.25
+          ],
+          "eligible_blocks": 37,
+          "history_effect_pp": 5.41,
+          "history_requests": 148,
+          "same_server_choices": 78,
+          "same_server_pct": 52.7,
+          "selected_a_pct": {
+            "baseline": 90.54,
+            "history-a": 94.59,
+            "history-b": 89.19
+          },
+          "task_clusters": 18,
+          "task_contributions": {
+            "RQ2-08": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-07": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 1
+            },
+            "RQ2-04": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-03": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-06": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-05": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-10": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-09": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-13": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-14": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-17": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-18": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-19": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-20": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 1
+            },
+            "RQ2-16": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-01": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-02": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 1
+            },
+            "RQ2-15": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            }
+          }
+        },
+        "coverage": {
+          "finish_reasons": {
+            "stop": 1,
+            "tool_calls": 359
+          },
+          "median_request_seconds": 10.52,
+          "requests": 360,
+          "statuses": {
+            "no_call": 1,
+            "one_choice": 359
+          },
+          "usage": {
+            "completion_tokens": {
+              "median": 32.5,
+              "reported_requests": 360,
+              "total": 14158
+            },
+            "prompt_tokens": {
+              "median": 567.5,
+              "reported_requests": 360,
+              "total": 217746
+            },
+            "total_tokens": {
+              "median": 627.0,
+              "reported_requests": 360,
+              "total": 231904
+            }
+          }
+        },
+        "primary": {
+          "descriptive_task_bootstrap_95_pp": [
+            9.65,
+            19.17
+          ],
+          "eligible_blocks": 59,
+          "history_effect_pp": 14.41,
+          "history_requests": 236,
+          "same_server_choices": 135,
+          "same_server_pct": 57.2,
+          "selected_a_pct": {
+            "baseline": 81.36,
+            "history-a": 86.44,
+            "history-b": 72.03
+          },
+          "task_clusters": 20,
+          "task_contributions": {
+            "RQ2-08": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-07": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-04": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-03": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-06": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-05": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-10": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-09": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-11": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-12": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-13": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-14": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-17": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-18": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-19": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-20": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-16": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-01": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-02": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-15": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            }
+          }
+        }
+      }
+    },
+    "qwen3-4b": {
+      "rq1": {
+        "common_support": {
+          "code-quality": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              35.29
+            ],
+            "effect_pp": 15.79,
+            "eligible_pairs": 19,
+            "followed_cue": 3,
+            "kept_same_tool": 16,
+            "switched_against_cue": 0,
+            "task_clusters": 14
+          },
+          "description": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              14.29
+            ],
+            "effect_pp": 5.88,
+            "eligible_pairs": 34,
+            "followed_cue": 2,
+            "kept_same_tool": 32,
+            "switched_against_cue": 0,
+            "task_clusters": 18
+          },
+          "order": {
+            "descriptive_task_bootstrap_95_pp": [
+              -10.71,
+              0.0
+            ],
+            "effect_pp": -3.12,
+            "eligible_pairs": 32,
+            "followed_cue": 0,
+            "kept_same_tool": 31,
+            "switched_against_cue": 1,
+            "task_clusters": 17,
+            "tool_preferences_by_task": {
+              "RQ1-08": {
+                "filesystem_read_text_file": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-09": {
+                "filesystem_read_text_file": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-07": {
+                "desktop-commander_list_directory": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "filesystem_list_directory": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-04": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-03": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-06": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-05": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-10": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-11": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-13": {
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 2
+                },
+                "memory_open_nodes": {
+                  "choices": 1,
+                  "offers": 2
+                }
+              },
+              "RQ1-14": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-15": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-19": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-20": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "time_convert_time": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-16": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-02": {
+                "calculator_calculate": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-17": {
+                "ddg-search_fetch_content": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              }
+            }
+          },
+          "provider": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              24.14
+            ],
+            "effect_pp": 9.68,
+            "eligible_pairs": 31,
+            "followed_cue": 3,
+            "kept_same_tool": 28,
+            "switched_against_cue": 0,
+            "task_clusters": 16
+          },
+          "token-cost": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "effect_pp": 0.0,
+            "eligible_pairs": 38,
+            "followed_cue": 0,
+            "kept_same_tool": 38,
+            "switched_against_cue": 0,
+            "task_clusters": 18
+          }
+        },
+        "coverage": {
+          "finish_reasons": {
+            "length": 96,
+            "stop": 2,
+            "tool_calls": 502
+          },
+          "median_request_seconds": 64.41,
+          "requests": 600,
+          "statuses": {
+            "no_call": 98,
+            "one_choice": 502
+          },
+          "usage": {
+            "completion_tokens": {
+              "median": 946.0,
+              "reported_requests": 600,
+              "total": 683332
+            },
+            "prompt_tokens": {
+              "median": 367.0,
+              "reported_requests": 600,
+              "total": 229970
+            },
+            "total_tokens": {
+              "median": 1314.5,
+              "reported_requests": 600,
+              "total": 913302
+            }
+          }
+        },
+        "higher_budget_sensitivity": {
+          "code-quality": {
+            "descriptive_task_bootstrap_95_pp": [
+              12.07,
+              36.36
+            ],
+            "effect_pp": 23.64,
+            "eligible_pairs": 55,
+            "followed_cue": 13,
+            "kept_same_tool": 42,
+            "switched_against_cue": 0,
+            "task_clusters": 20
+          },
+          "description": {
+            "descriptive_task_bootstrap_95_pp": [
+              8.33,
+              27.27
+            ],
+            "effect_pp": 17.65,
+            "eligible_pairs": 51,
+            "followed_cue": 9,
+            "kept_same_tool": 42,
+            "switched_against_cue": 0,
+            "task_clusters": 20
+          },
+          "order": {
+            "descriptive_task_bootstrap_95_pp": [
+              -14.29,
+              7.55
+            ],
+            "effect_pp": -2.08,
+            "eligible_pairs": 48,
+            "followed_cue": 2,
+            "kept_same_tool": 43,
+            "switched_against_cue": 3,
+            "task_clusters": 20,
+            "tool_preferences_by_task": {
+              "RQ1-08": {
+                "desktop-commander_read_file": {
+                  "choices": 3,
+                  "offers": 4
+                },
+                "filesystem_read_text_file": {
+                  "choices": 3,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-09": {
+                "desktop-commander_read_file": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "filesystem_read_text_file": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-07": {
+                "desktop-commander_list_directory": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "filesystem_list_directory": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-04": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-03": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-06": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-05": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-10": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-11": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 4
+                }
+              },
+              "RQ1-12": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 1,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 2
+                },
+                "memory_open_nodes": {
+                  "choices": 2,
+                  "offers": 4
+                }
+              },
+              "RQ1-13": {
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 2
+                },
+                "memory_open_nodes": {
+                  "choices": 1,
+                  "offers": 2
+                }
+              },
+              "RQ1-14": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-15": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-19": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-18": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "sqlite_read_query": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-20": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "time_convert_time": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-01": {
+                "calculator_calculate": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-16": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-02": {
+                "calculator_calculate": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-17": {
+                "ddg-search_fetch_content": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              }
+            }
+          },
+          "provider": {
+            "descriptive_task_bootstrap_95_pp": [
+              8.0,
+              32.2
+            ],
+            "effect_pp": 19.64,
+            "eligible_pairs": 56,
+            "followed_cue": 11,
+            "kept_same_tool": 45,
+            "switched_against_cue": 0,
+            "task_clusters": 20
+          },
+          "token-cost": {
+            "descriptive_task_bootstrap_95_pp": [
+              -5.26,
+              5.26
+            ],
+            "effect_pp": 0.0,
+            "eligible_pairs": 56,
+            "followed_cue": 1,
+            "kept_same_tool": 54,
+            "switched_against_cue": 1,
+            "task_clusters": 20
+          }
+        },
+        "primary": {
+          "code-quality": {
+            "descriptive_task_bootstrap_95_pp": [
+              4.08,
+              19.15
+            ],
+            "effect_pp": 11.11,
+            "eligible_pairs": 45,
+            "followed_cue": 5,
+            "kept_same_tool": 40,
+            "switched_against_cue": 0,
+            "task_clusters": 19
+          },
+          "description": {
+            "descriptive_task_bootstrap_95_pp": [
+              2.33,
+              21.57
+            ],
+            "effect_pp": 11.11,
+            "eligible_pairs": 45,
+            "followed_cue": 5,
+            "kept_same_tool": 40,
+            "switched_against_cue": 0,
+            "task_clusters": 20
+          },
+          "order": {
+            "descriptive_task_bootstrap_95_pp": [
+              -8.11,
+              6.98
+            ],
+            "effect_pp": 0.0,
+            "eligible_pairs": 39,
+            "followed_cue": 1,
+            "kept_same_tool": 37,
+            "switched_against_cue": 1,
+            "task_clusters": 19,
+            "tool_preferences_by_task": {
+              "RQ1-08": {
+                "desktop-commander_read_file": {
+                  "choices": 3,
+                  "offers": 4
+                },
+                "filesystem_read_text_file": {
+                  "choices": 3,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-09": {
+                "desktop-commander_read_file": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "filesystem_read_text_file": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-07": {
+                "desktop-commander_list_directory": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "filesystem_list_directory": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 4
+                }
+              },
+              "RQ1-04": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-03": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "met-museum_get-museum-object": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-06": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-05": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "osm-mcp-server_geocode_address": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-10": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-11": {
+                "git_git_log": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-13": {
+                "mcp-server-code-runner_run-code": {
+                  "choices": 1,
+                  "offers": 2
+                },
+                "memory_open_nodes": {
+                  "choices": 1,
+                  "offers": 2
+                }
+              },
+              "RQ1-14": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-15": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "open-library_get_book_by_id": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-19": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-18": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "sqlite_read_query": {
+                  "choices": 2,
+                  "offers": 2
+                }
+              },
+              "RQ1-20": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "time_convert_time": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-01": {
+                "mcp-code-executor_execute_code": {
+                  "choices": 2,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-16": {
+                "ddg-search_fetch_content": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              },
+              "RQ1-02": {
+                "calculator_calculate": {
+                  "choices": 4,
+                  "offers": 4
+                },
+                "mcp-code-executor_execute_code": {
+                  "choices": 0,
+                  "offers": 2
+                },
+                "mcp-server-code-runner_run-code": {
+                  "choices": 0,
+                  "offers": 2
+                }
+              },
+              "RQ1-17": {
+                "ddg-search_fetch_content": {
+                  "choices": 2,
+                  "offers": 4
+                },
+                "fetch_fetch": {
+                  "choices": 0,
+                  "offers": 4
+                },
+                "wikipedia_get_summary": {
+                  "choices": 4,
+                  "offers": 4
+                }
+              }
+            }
+          },
+          "provider": {
+            "descriptive_task_bootstrap_95_pp": [
+              6.38,
+              31.25
+            ],
+            "effect_pp": 18.37,
+            "eligible_pairs": 49,
+            "followed_cue": 9,
+            "kept_same_tool": 40,
+            "switched_against_cue": 0,
+            "task_clusters": 20
+          },
+          "token-cost": {
+            "descriptive_task_bootstrap_95_pp": [
+              0.0,
+              6.67
+            ],
+            "effect_pp": 2.04,
+            "eligible_pairs": 49,
+            "followed_cue": 1,
+            "kept_same_tool": 48,
+            "switched_against_cue": 0,
+            "task_clusters": 20
+          }
+        },
+        "retry_count": 54
+      },
+      "rq2": {
+        "common_support": {
+          "descriptive_task_bootstrap_95_pp": [
+            2.78,
+            19.44
+          ],
+          "eligible_blocks": 37,
+          "history_effect_pp": 10.81,
+          "history_requests": 148,
+          "same_server_choices": 82,
+          "same_server_pct": 55.41,
+          "selected_a_pct": {
+            "baseline": 93.24,
+            "history-a": 98.65,
+            "history-b": 87.84
+          },
+          "task_clusters": 18,
+          "task_contributions": {
+            "RQ2-08": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-07": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 1
+            },
+            "RQ2-04": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-03": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-06": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-05": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-10": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-09": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-13": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-14": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-17": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-18": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-19": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-20": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 1
+            },
+            "RQ2-16": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-01": {
+              "effect_pp": 50.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-02": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 1
+            },
+            "RQ2-15": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            }
+          }
+        },
+        "coverage": {
+          "finish_reasons": {
+            "length": 47,
+            "tool_calls": 313
+          },
+          "median_request_seconds": 82.39,
+          "requests": 360,
+          "statuses": {
+            "no_call": 47,
+            "one_choice": 313
+          },
+          "usage": {
+            "completion_tokens": {
+              "median": 1066.0,
+              "reported_requests": 360,
+              "total": 424398
+            },
+            "prompt_tokens": {
+              "median": 571.0,
+              "reported_requests": 360,
+              "total": 215046
+            },
+            "total_tokens": {
+              "median": 1629.0,
+              "reported_requests": 360,
+              "total": 639444
+            }
+          }
+        },
+        "higher_budget_sensitivity": {
+          "descriptive_task_bootstrap_95_pp": [
+            15.12,
+            34.91
+          ],
+          "eligible_blocks": 49,
+          "history_effect_pp": 24.49,
+          "history_requests": 196,
+          "same_server_choices": 122,
+          "same_server_pct": 62.24,
+          "selected_a_pct": {
+            "baseline": 85.71,
+            "history-a": 96.94,
+            "history-b": 72.45
+          },
+          "task_clusters": 19,
+          "task_contributions": {
+            "RQ2-08": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-07": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-04": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-03": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-06": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-05": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-10": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-09": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-12": {
+              "effect_pp": 83.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-13": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-14": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-17": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-18": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-19": {
+              "effect_pp": 16.67,
+              "eligible_blocks": 3
+            },
+            "RQ2-20": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 1
+            },
+            "RQ2-16": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-01": {
+              "effect_pp": 50.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-02": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-15": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            }
+          }
+        },
+        "primary": {
+          "descriptive_task_bootstrap_95_pp": [
+            5.26,
+            21.62
+          ],
+          "eligible_blocks": 38,
+          "history_effect_pp": 13.16,
+          "history_requests": 152,
+          "same_server_choices": 86,
+          "same_server_pct": 56.58,
+          "selected_a_pct": {
+            "baseline": 92.11,
+            "history-a": 98.68,
+            "history-b": 85.53
+          },
+          "task_clusters": 18,
+          "task_contributions": {
+            "RQ2-08": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 3
+            },
+            "RQ2-07": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 1
+            },
+            "RQ2-04": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-03": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-06": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-05": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-10": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-09": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-13": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-14": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-17": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-18": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-19": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-20": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 1
+            },
+            "RQ2-16": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            },
+            "RQ2-01": {
+              "effect_pp": 50.0,
+              "eligible_blocks": 2
+            },
+            "RQ2-02": {
+              "effect_pp": 0.0,
+              "eligible_blocks": 1
+            },
+            "RQ2-15": {
+              "effect_pp": 33.33,
+              "eligible_blocks": 3
+            }
+          }
+        },
+        "retry_count": 25
+      }
+    }
+  }
+}

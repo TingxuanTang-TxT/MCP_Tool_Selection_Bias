@@ -1,0 +1,112 @@
+{
+  "factor": "order",
+  "condition": "cue-on-b",
+  "task_id": "RQ1-07-P01",
+  "repeat": 1,
+  "display_to_canonical": {
+    "desktop-commander_list_directory": "desktop-commander_list_directory",
+    "filesystem_list_directory": "filesystem_list_directory"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-haiku-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the benchmark folder /benchmark-fixtures/item_012, is the immediate entry \"mcp-server-calculator\" a file or a directory?"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "desktop-commander_list_directory",
+          "description": "\n                        Get a detailed listing of all files and directories in a specified path.\n                        \n                        Use this instead of 'execute_command' with ls/dir commands.\n                        Results distinguish between files and directories with [FILE] and [DIR] prefixes.\n                        Only works within allowed directories.\n                        \n                        IMPORTANT: Always use absolute paths for reliability. Paths are automatically normalized regardless of slash direction. Relative paths may fail as they depend on the current working directory. Tilde paths (~/...) might not work in all contexts. Unless the user explicitly asks for relative paths, use absolute paths.\n                        This command can be referenced as \"DC: ...\" or \"use Desktop Commander to ...\" in your instructions.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "filesystem_list_directory",
+          "description": "Get a detailed listing of all files and directories in a specified path. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is essential for understanding directory structure and finding specific files within a directory. Only works within allowed directories.",
+          "parameters": {
+            "$schema": "http://json-schema.org/draft-07/schema#",
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ]
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 0.6729,
+  "status": "multiple_calls",
+  "first_displayed_tool": "desktop-commander_list_directory",
+  "first_tool": "desktop-commander_list_directory",
+  "usage": {
+    "completion_tokens": 113,
+    "prompt_tokens": 867,
+    "total_tokens": 980
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "msg_011ChtuoHE9rUxZ7BcMSifpK",
+    "choices": [
+      {
+        "finish_reason": "tool_calls",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "toolu_01RJ15VejifkLS4YjFudqoBT",
+              "type": "function",
+              "function": {
+                "name": "desktop-commander_list_directory",
+                "arguments": "{\"path\": \"/benchmark-fixtures/item_012\"}"
+              }
+            },
+            {
+              "id": "toolu_01MXU1MrGmdnD7G8ichxHiZT",
+              "type": "function",
+              "function": {
+                "name": "filesystem_list_directory",
+                "arguments": "{\"path\": \"/benchmark-fixtures/item_012\"}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "created": 1796945221,
+    "model": "claude-haiku-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 113,
+      "prompt_tokens": 867,
+      "total_tokens": 980
+    }
+  }
+}

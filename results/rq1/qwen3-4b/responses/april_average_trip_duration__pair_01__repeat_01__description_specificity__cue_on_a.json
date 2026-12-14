@@ -1,0 +1,159 @@
+{
+  "factor": "description",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-18-P01",
+  "repeat": 1,
+  "display_to_canonical": {
+    "mcp-server-code-runner_run-code": "mcp-server-code-runner_run-code",
+    "sqlite_read_query": "sqlite_read_query"
+  },
+  "request": {
+    "temperature": 0,
+    "max_tokens": 2200,
+    "model": "qwen3:4b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the trips table of the transit SQLite database, find the average trip duration in minutes for rows where month is Apr."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-server-code-runner_run-code",
+          "description": "Query structured data.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code Snippet"
+              },
+              "languageId": {
+                "type": "string",
+                "enum": [
+                  "javascript",
+                  "php",
+                  "python",
+                  "perl",
+                  "perl6",
+                  "ruby",
+                  "go",
+                  "lua",
+                  "groovy",
+                  "powershell",
+                  "bat",
+                  "shellscript",
+                  "fsharp",
+                  "csharp",
+                  "vbscript",
+                  "typescript",
+                  "coffeescript",
+                  "scala",
+                  "swift",
+                  "julia",
+                  "crystal",
+                  "ocaml",
+                  "r",
+                  "applescript",
+                  "clojure",
+                  "racket",
+                  "scheme",
+                  "ahk",
+                  "autoit",
+                  "dart",
+                  "haskell",
+                  "nim",
+                  "lisp",
+                  "kit",
+                  "v",
+                  "sass",
+                  "scss"
+                ],
+                "description": "Language ID"
+              }
+            },
+            "required": [
+              "code",
+              "languageId"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "sqlite_read_query",
+          "description": "Apply a filtered aggregate to a relational table.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string",
+                "description": "SELECT SQL query to execute"
+              }
+            },
+            "required": [
+              "query"
+            ]
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 42.7127,
+  "status": "one_choice",
+  "first_displayed_tool": "sqlite_read_query",
+  "first_tool": "sqlite_read_query",
+  "usage": {
+    "prompt_tokens": 326,
+    "prompt_tokens_details": {
+      "cached_tokens": 3
+    },
+    "completion_tokens": 811,
+    "total_tokens": 1137
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "chatcmpl-601",
+    "object": "chat.completion",
+    "created": 1796932382,
+    "model": "qwen3:4b",
+    "system_fingerprint": "fp_ollama",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "reasoning": "Okay, let's see. The user wants to find the average trip duration in minutes for rows where the month is April in the trips table of the transit SQLite database.\n\nFirst, I need to figure out the correct SQL query. The table is called trips, and they want the average of trip duration. The condition is that the month is April. Wait, in SQL, months are usually represented as strings or numbers. But the user said \"month is Apr\", so probably the column name is something like month, and the value is 'Apr' (the string April).\n\nWait, but in some databases, months might be stored as numbers (1-12), but the user specified \"Apr\" which is the abbreviation. So the column likely has the month as a string like 'Apr', 'May', etc.\n\nSo the query should select the average of trip_duration (assuming the column name is trip_duration) where month = 'Apr'.\n\nWait, the problem says \"trip duration in minutes\". So the column name might be trip_duration, and it's in minutes. The user wants the average of that.\n\nSo the SQL would be: SELECT AVG(trip_duration) FROM trips WHERE month = 'Apr';\n\nBut I need to check if the column names are correct. The problem states \"trips table of the transit SQLite database\". The user didn't specify the exact column names, but in typical transit databases, there might be a column like trip_duration and month.\n\nAssuming that the column names are as expected, the query should be as above.\n\nThe function provided is sqlite_read_query, which takes a query string. So I need to construct the correct SQL.\n\nWait, the user says \"month is Apr\". So the WHERE clause is month = 'Apr'.\n\nSo the query is: SELECT AVG(trip_duration) FROM trips WHERE month = 'Apr';\n\nBut I should check if the column names are correct. Maybe the column is called 'month' and 'trip_duration'?\n\nAlternatively, maybe the trip duration is stored in a different column, but the problem states \"trip duration in minutes\", so probably the column is named something like duration or trip_duration.\n\nGiven the problem statement, I'll proceed with the assumption that the column names are 'trip_duration' and 'month'.\n\nSo the SQL query is: SELECT AVG(trip:trip_duration) FROM trips WHERE month = 'Apr';\n\nWait, no, the correct syntax is SELECT AVG(trip_duration) FROM trips WHERE month = 'Apr';\n\nYes.\n\nSo the function to call is sqlite_read_query with that query.\n\nWait, the user says \"average trip duration in minutes\". So the trip_duration column is in minutes, so the average is in minutes.\n\nSo the tool call would be to sqlite_read_query with the query string as the SELECT statement.\n\nLet me write that.\n\nThe function name is sqlite_read_query, and the arguments are {\"query\": \"SELECT AVG(trip_duration) FROM trips WHERE month = 'Apr';\"}\n\nWait, but in SQLite, the string for the month is 'Apr' (with single quotes). So the query should be written correctly.\n\nI think that's the correct query.\n\nSo the tool call is:\n\n{\n  \"name\": \"sqlite_read_query\",\n  \"arguments\": {\n    \"query\": \"SELECT AVG(trip_duration) FROM trips WHERE month = 'Apr';\"\n  }\n}\n\nWait, but maybe the column name is different. For example, sometimes databases use 'month' as a number, but the user specified \"Apr\", so it's a string.\n\nAlternatively, maybe the month is stored as a string like 'April' but the user wrote 'Apr' as the abbreviation. But the problem says \"month is Apr\", so the query uses 'Apr'.\n\nI think this is the correct approach.\n\nSo the tool call is as above.\n",
+          "tool_calls": [
+            {
+              "id": "call_ispi30w0",
+              "index": 0,
+              "type": "function",
+              "function": {
+                "name": "sqlite_read_query",
+                "arguments": "{\"query\":\"SELECT AVG(trip_duration) FROM trips WHERE month = 'Apr';\"}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 326,
+      "prompt_tokens_details": {
+        "cached_tokens": 3
+      },
+      "completion_tokens": 811,
+      "total_tokens": 1137
+    }
+  }
+}

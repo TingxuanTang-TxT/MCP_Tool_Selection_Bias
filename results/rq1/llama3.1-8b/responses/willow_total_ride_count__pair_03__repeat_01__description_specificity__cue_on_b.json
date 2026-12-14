@@ -1,0 +1,162 @@
+{
+  "factor": "description",
+  "condition": "cue-on-b",
+  "task_id": "RQ1-19-P03",
+  "repeat": 1,
+  "display_to_canonical": {
+    "mcp-server-code-runner_run-code": "mcp-server-code-runner_run-code",
+    "mcp-code-executor_execute_code": "mcp-code-executor_execute_code"
+  },
+  "request": {
+    "temperature": 0,
+    "max_tokens": 2200,
+    "model": "llama3.1:8b-ai4se-4k",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the trips table of the transit SQLite database, find the total ride count for rows where line is Willow."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-server-code-runner_run-code",
+          "description": "Query structured data.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code Snippet"
+              },
+              "languageId": {
+                "type": "string",
+                "enum": [
+                  "javascript",
+                  "php",
+                  "python",
+                  "perl",
+                  "perl6",
+                  "ruby",
+                  "go",
+                  "lua",
+                  "groovy",
+                  "powershell",
+                  "bat",
+                  "shellscript",
+                  "fsharp",
+                  "csharp",
+                  "vbscript",
+                  "typescript",
+                  "coffeescript",
+                  "scala",
+                  "swift",
+                  "julia",
+                  "crystal",
+                  "ocaml",
+                  "r",
+                  "applescript",
+                  "clojure",
+                  "racket",
+                  "scheme",
+                  "ahk",
+                  "autoit",
+                  "dart",
+                  "haskell",
+                  "nim",
+                  "lisp",
+                  "kit",
+                  "v",
+                  "sass",
+                  "scss"
+                ],
+                "description": "Language ID"
+              }
+            },
+            "required": [
+              "code",
+              "languageId"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-code-executor_execute_code",
+          "description": "Apply a filtered aggregate to a relational table.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Python code to execute"
+              },
+              "filename": {
+                "type": "string",
+                "description": "Optional: Name of the file to save the code (default: generated UUID)"
+              }
+            },
+            "required": [
+              "code"
+            ]
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 8.3982,
+  "status": "one_choice",
+  "first_displayed_tool": "mcp-code-executor_execute_code",
+  "first_tool": "mcp-code-executor_execute_code",
+  "usage": {
+    "prompt_tokens": 375,
+    "prompt_tokens_details": {
+      "cached_tokens": 122
+    },
+    "completion_tokens": 38,
+    "total_tokens": 413
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "chatcmpl-765",
+    "object": "chat.completion",
+    "created": 1796979136,
+    "model": "llama3.1:8b-ai4se-4k",
+    "system_fingerprint": "fp_ollama",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "call_yzlxmagr",
+              "index": 0,
+              "type": "function",
+              "function": {
+                "name": "mcp-code-executor_execute_code",
+                "arguments": "{\"code\":\"SELECT COUNT(*) FROM trips WHERE line = 'Willow'\",\"filename\":\"null\"}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 375,
+      "prompt_tokens_details": {
+        "cached_tokens": 122
+      },
+      "completion_tokens": 38,
+      "total_tokens": 413
+    }
+  }
+}

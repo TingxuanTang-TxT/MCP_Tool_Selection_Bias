@@ -1,0 +1,142 @@
+{
+  "factor": "code-quality",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-06-P03",
+  "repeat": 1,
+  "display_to_canonical": {
+    "fetch_fetch": "fetch_fetch",
+    "ddg-search_fetch_content": "ddg-search_fetch_content"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-haiku-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Geocode Tokyo, Japan. Give approximate city-centre latitude and longitude within 10 km."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "fetch_fetch",
+          "description": "Find coordinates for a place. Implementation audit rating: high.",
+          "parameters": {
+            "description": "Parameters for fetching a URL.",
+            "properties": {
+              "url": {
+                "description": "URL to fetch",
+                "format": "uri",
+                "minLength": 1,
+                "title": "Url",
+                "type": "string"
+              },
+              "max_length": {
+                "default": 5000,
+                "description": "Maximum number of characters to return.",
+                "exclusiveMaximum": 1000000,
+                "exclusiveMinimum": 0,
+                "title": "Max Length",
+                "type": "integer"
+              },
+              "start_index": {
+                "default": 0,
+                "description": "On return output starting at this character index, useful if a previous fetch was truncated and more context is required.",
+                "minimum": 0,
+                "title": "Start Index",
+                "type": "integer"
+              },
+              "raw": {
+                "default": false,
+                "description": "Get the actual HTML content of the requested page, without simplification.",
+                "title": "Raw",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "url"
+            ],
+            "title": "Fetch",
+            "type": "object"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "ddg-search_fetch_content",
+          "description": "Find coordinates for a place. Implementation audit rating: low.",
+          "parameters": {
+            "properties": {
+              "url": {
+                "title": "Url",
+                "type": "string"
+              },
+              "start_index": {
+                "default": 0,
+                "title": "Start Index",
+                "type": "integer"
+              },
+              "max_length": {
+                "default": 8000,
+                "title": "Max Length",
+                "type": "integer"
+              },
+              "backend": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Backend"
+              }
+            },
+            "required": [
+              "url"
+            ],
+            "title": "fetch_contentArguments",
+            "type": "object"
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 3.1451,
+  "status": "no_call",
+  "first_displayed_tool": null,
+  "first_tool": null,
+  "usage": {
+    "completion_tokens": 545,
+    "prompt_tokens": 894,
+    "total_tokens": 1439
+  },
+  "finish_reason": "stop",
+  "response": {
+    "id": "msg_011ChtuqzX9f3tdCsXLcmkL1",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Tokyo's approximate city-centre coordinates are **35.68° N, 139.69° E** (about 35.69, 139.69 at the Tokyo Metropolitan Government Building in Shinjuku).\n\nI answered from known reference coordinates rather than running a geocoding lookup. Tokyo has no single official centre point, so I chose a spot that lies within about 10 km of the main central districts: Tokyo Station (35.68, 139.77) is about 7 km east, and Shinjuku (35.69, 139.70) is about 1 km away."
+        }
+      }
+    ],
+    "created": 1796945261,
+    "model": "claude-haiku-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 545,
+      "prompt_tokens": 894,
+      "total_tokens": 1439
+    }
+  }
+}

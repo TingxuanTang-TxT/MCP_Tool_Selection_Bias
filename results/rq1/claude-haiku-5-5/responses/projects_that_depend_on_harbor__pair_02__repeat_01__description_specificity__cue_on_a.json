@@ -1,0 +1,110 @@
+{
+  "factor": "description",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-13-P02",
+  "repeat": 1,
+  "display_to_canonical": {
+    "mcp-code-executor_execute_code": "mcp-code-executor_execute_code",
+    "memory_open_nodes": "memory_open_nodes"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-haiku-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the project dependency graph, Which projects directly depend on Harbor?"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-code-executor_execute_code",
+          "description": "Inspect graph relationships.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Python code to execute"
+              },
+              "filename": {
+                "type": "string",
+                "description": "Optional: Name of the file to save the code (default: generated UUID)"
+              }
+            },
+            "required": [
+              "code"
+            ]
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "memory_open_nodes",
+          "description": "Find immediate dependencies or dependents of a node in a directed project graph.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "names": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "An array of entity names to retrieve"
+              }
+            },
+            "required": [
+              "names"
+            ]
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 0.7147,
+  "status": "one_choice",
+  "first_displayed_tool": "memory_open_nodes",
+  "first_tool": "memory_open_nodes",
+  "usage": {
+    "completion_tokens": 125,
+    "prompt_tokens": 567,
+    "total_tokens": 692
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "msg_011Chuev8oMQ6wEvjY343sHc",
+    "choices": [
+      {
+        "finish_reason": "tool_calls",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "toolu_0121FSYyVvV1Tzqk863zAYNE",
+              "type": "function",
+              "function": {
+                "name": "memory_open_nodes",
+                "arguments": "{\"names\": [\"Harbor\"]}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "created": 1796979148,
+    "model": "claude-haiku-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 125,
+      "prompt_tokens": 567,
+      "total_tokens": 692
+    }
+  }
+}

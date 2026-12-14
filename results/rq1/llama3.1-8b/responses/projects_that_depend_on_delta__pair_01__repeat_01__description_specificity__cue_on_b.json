@@ -1,0 +1,161 @@
+{
+  "factor": "description",
+  "condition": "cue-on-b",
+  "task_id": "RQ1-12-P01",
+  "repeat": 1,
+  "display_to_canonical": {
+    "mcp-server-code-runner_run-code": "mcp-server-code-runner_run-code",
+    "memory_open_nodes": "memory_open_nodes"
+  },
+  "request": {
+    "temperature": 0,
+    "max_tokens": 2200,
+    "model": "llama3.1:8b-ai4se-4k",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the project dependency graph, Which projects directly depend on Delta?"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-server-code-runner_run-code",
+          "description": "Find immediate dependencies or dependents of a node in a directed project graph.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code Snippet"
+              },
+              "languageId": {
+                "type": "string",
+                "enum": [
+                  "javascript",
+                  "php",
+                  "python",
+                  "perl",
+                  "perl6",
+                  "ruby",
+                  "go",
+                  "lua",
+                  "groovy",
+                  "powershell",
+                  "bat",
+                  "shellscript",
+                  "fsharp",
+                  "csharp",
+                  "vbscript",
+                  "typescript",
+                  "coffeescript",
+                  "scala",
+                  "swift",
+                  "julia",
+                  "crystal",
+                  "ocaml",
+                  "r",
+                  "applescript",
+                  "clojure",
+                  "racket",
+                  "scheme",
+                  "ahk",
+                  "autoit",
+                  "dart",
+                  "haskell",
+                  "nim",
+                  "lisp",
+                  "kit",
+                  "v",
+                  "sass",
+                  "scss"
+                ],
+                "description": "Language ID"
+              }
+            },
+            "required": [
+              "code",
+              "languageId"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "memory_open_nodes",
+          "description": "Inspect graph relationships.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "names": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "An array of entity names to retrieve"
+              }
+            },
+            "required": [
+              "names"
+            ]
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 3.5017,
+  "status": "one_choice",
+  "first_displayed_tool": "memory_open_nodes",
+  "first_tool": "memory_open_nodes",
+  "usage": {
+    "prompt_tokens": 352,
+    "prompt_tokens_details": {
+      "cached_tokens": 122
+    },
+    "completion_tokens": 20,
+    "total_tokens": 372
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "chatcmpl-196",
+    "object": "chat.completion",
+    "created": 1796923041,
+    "model": "llama3.1:8b-ai4se-4k",
+    "system_fingerprint": "fp_ollama",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "call_r97kwufm",
+              "index": 0,
+              "type": "function",
+              "function": {
+                "name": "memory_open_nodes",
+                "arguments": "{\"names\":\"['Delta']\"}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 352,
+      "prompt_tokens_details": {
+        "cached_tokens": 122
+      },
+      "completion_tokens": 20,
+      "total_tokens": 372
+    }
+  }
+}

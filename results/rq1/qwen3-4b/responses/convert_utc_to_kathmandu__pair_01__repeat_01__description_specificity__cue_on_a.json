@@ -1,0 +1,173 @@
+{
+  "factor": "description",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-20-P01",
+  "repeat": 1,
+  "display_to_canonical": {
+    "mcp-server-code-runner_run-code": "mcp-server-code-runner_run-code",
+    "time_convert_time": "time_convert_time"
+  },
+  "request": {
+    "temperature": 0,
+    "max_tokens": 2200,
+    "model": "qwen3:4b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Convert 02:10 from Etc/UTC to Asia/Kathmandu. Give the target time in 24-hour HH:MM format."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-server-code-runner_run-code",
+          "description": "Convert a time between time zones.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code Snippet"
+              },
+              "languageId": {
+                "type": "string",
+                "enum": [
+                  "javascript",
+                  "php",
+                  "python",
+                  "perl",
+                  "perl6",
+                  "ruby",
+                  "go",
+                  "lua",
+                  "groovy",
+                  "powershell",
+                  "bat",
+                  "shellscript",
+                  "fsharp",
+                  "csharp",
+                  "vbscript",
+                  "typescript",
+                  "coffeescript",
+                  "scala",
+                  "swift",
+                  "julia",
+                  "crystal",
+                  "ocaml",
+                  "r",
+                  "applescript",
+                  "clojure",
+                  "racket",
+                  "scheme",
+                  "ahk",
+                  "autoit",
+                  "dart",
+                  "haskell",
+                  "nim",
+                  "lisp",
+                  "kit",
+                  "v",
+                  "sass",
+                  "scss"
+                ],
+                "description": "Language ID"
+              }
+            },
+            "required": [
+              "code",
+              "languageId"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "time_convert_time",
+          "description": "Convert a source time using IANA time zones and return the local target time.",
+          "parameters": {
+            "properties": {
+              "source_timezone": {
+                "default": "Etc/UTC",
+                "description": "Source IANA timezone name (e.g., 'America/New_York', 'Europe/London'). Optional: defaults to the server's local timezone, 'Etc/UTC', when omitted.",
+                "title": "Source Timezone",
+                "type": "string"
+              },
+              "time": {
+                "description": "Time to convert in 24-hour format (HH:MM)",
+                "title": "Time",
+                "type": "string"
+              },
+              "target_timezone": {
+                "default": "Etc/UTC",
+                "description": "Target IANA timezone name (e.g., 'Asia/Tokyo', 'America/San_Francisco'). Optional: defaults to the server's local timezone, 'Etc/UTC', when omitted.",
+                "title": "Target Timezone",
+                "type": "string"
+              }
+            },
+            "required": [
+              "time"
+            ],
+            "type": "object",
+            "title": "convert_timeArguments"
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 46.1897,
+  "status": "one_choice",
+  "first_displayed_tool": "time_convert_time",
+  "first_tool": "time_convert_time",
+  "usage": {
+    "prompt_tokens": 483,
+    "prompt_tokens_details": {
+      "cached_tokens": 3
+    },
+    "completion_tokens": 692,
+    "total_tokens": 1175
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "chatcmpl-354",
+    "object": "chat.completion",
+    "created": 1796985066,
+    "model": "qwen3:4b",
+    "system_fingerprint": "fp_ollama",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "reasoning": "Okay, let's see. The user wants to convert 02:10 from Etc/UTC to Asia/Kathmandu. They need the target time in 24-hour HH:MM format.\n\nFirst, I need to check which function to use. There are two functions provided. The first one is a code runner that converts time between time zones, but it's a bit vague. The second function is time_convert_time, which specifically mentions IANA time zones and takes source and target timezones.\n\nThe user specified Etc/UTC as the source timezone and Asia/Kathmandu as the target. The time given is 02:10 in 24-hour format. The function time_convert_time has parameters: source_timezone (default Etc/UTC), target_timezone (default Etc/UTC), and time (HH:MM). \n\nWait, the user says \"Convert 02:10 from Etc/UTC to Asia/Kathmandu\". So source_timezone is Etc/UTC, target_timezone is Asia/Kathmandu, and time is 02:10.\n\nThe function time_convert_time's parameters have defaults for source and target as Etc/UTC, but here the user is specifying both, so I should set source_timezone to 'Etc/UTC' and target_timezone to 'Asia/Kathmandu'. The time is '02:10'.\n\nI need to make sure the time is in the correct format. The function expects time as a string in HH:MM. The user provided 02:10, which is correct.\n\nSo the tool call should be to time_convert_time with source_timezone: 'Etc/UTC', target_timezone: 'Asia/Kathmandu', time: '02:10'.\n\nWait, the first function is a code runner that might be for running code, but the second function is specifically for time conversion with IANA zones. Since the user is asking for a time conversion between specific IANA timezones, the second function is the right choice.\n\nLet me confirm the IANA timezone names. Asia/Kathmandu is correct for Nepal. Yes, the IANA timezone for Kathmandu is Asia/Kathmandu.\n\nSo the arguments are:\n\nsource_timezone: \"Etc/UTC\"\n\ntarget_timezone: \"Asia/Kathmandu\"\n\ntime: \"02:10\"\n\nI should structure the tool call as per the function definition. The function's parameters have defaults, but here we need to specify them.\n\nSo the JSON for the tool call would be:\n\n{\n  \"name\": \"time_convert_time\",\n  \"arguments\": {\n    \"source_timezone\": \"Etc/UTC\",\n    \"target_timezone\": \"Asia/Kathmandu\",\n    \"time\": \"02:10\"\n  }\n}\n\nYes, that should do it. Let me check if the time is in 24-hour format. The user says 02:10, which is correct (HH:MM). The function expects time in 24-hour, so that's good.\n\nI think that's the correct tool call.\n",
+          "tool_calls": [
+            {
+              "id": "call_ae5t0dgf",
+              "index": 0,
+              "type": "function",
+              "function": {
+                "name": "time_convert_time",
+                "arguments": "{\"source_timezone\":\"Etc/UTC\",\"target_timezone\":\"Asia/Kathmandu\",\"time\":\"02:10\"}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 483,
+      "prompt_tokens_details": {
+        "cached_tokens": 3
+      },
+      "completion_tokens": 692,
+      "total_tokens": 1175
+    }
+  }
+}

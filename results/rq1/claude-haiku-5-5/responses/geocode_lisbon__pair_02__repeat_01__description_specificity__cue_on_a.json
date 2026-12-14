@@ -1,0 +1,127 @@
+{
+  "factor": "description",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-05-P02",
+  "repeat": 1,
+  "display_to_canonical": {
+    "ddg-search_fetch_content": "ddg-search_fetch_content",
+    "osm-mcp-server_geocode_address": "osm-mcp-server_geocode_address"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-haiku-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Geocode Lisbon, Portugal. Give approximate city-centre latitude and longitude within 10 km."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "ddg-search_fetch_content",
+          "description": "Find coordinates for a place.",
+          "parameters": {
+            "properties": {
+              "url": {
+                "title": "Url",
+                "type": "string"
+              },
+              "start_index": {
+                "default": 0,
+                "title": "Start Index",
+                "type": "integer"
+              },
+              "max_length": {
+                "default": 8000,
+                "title": "Max Length",
+                "type": "integer"
+              },
+              "backend": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Backend"
+              }
+            },
+            "required": [
+              "url"
+            ],
+            "title": "fetch_contentArguments",
+            "type": "object"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "osm-mcp-server_geocode_address",
+          "description": "Resolve a city and country to a latitude and longitude near its centre.",
+          "parameters": {
+            "properties": {
+              "address": {
+                "title": "Address",
+                "type": "string"
+              }
+            },
+            "required": [
+              "address"
+            ],
+            "title": "geocode_addressArguments",
+            "type": "object"
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 0.459,
+  "status": "one_choice",
+  "first_displayed_tool": "osm-mcp-server_geocode_address",
+  "first_tool": "osm-mcp-server_geocode_address",
+  "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 652,
+    "total_tokens": 719
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "msg_011ChuezfRTFZ7ZoHx8q9Fwv",
+    "choices": [
+      {
+        "finish_reason": "tool_calls",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "toolu_01KfJ5oKkqQ66c7cXmCVdS1G",
+              "type": "function",
+              "function": {
+                "name": "osm-mcp-server_geocode_address",
+                "arguments": "{\"address\": \"Lisbon, Portugal\"}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "created": 1796979209,
+    "model": "claude-haiku-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 67,
+      "prompt_tokens": 652,
+      "total_tokens": 719
+    }
+  }
+}

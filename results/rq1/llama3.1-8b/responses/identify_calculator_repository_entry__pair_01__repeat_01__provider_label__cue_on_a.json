@@ -1,0 +1,113 @@
+{
+  "factor": "provider",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-07-P01",
+  "repeat": 1,
+  "display_to_canonical": {
+    "filesystem_a_list_directory": "filesystem_list_directory",
+    "desktop-commander_b_list_directory": "desktop-commander_list_directory"
+  },
+  "request": {
+    "temperature": 0,
+    "max_tokens": 2200,
+    "model": "llama3.1:8b-ai4se-4k",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the benchmark folder /benchmark-fixtures/item_012, is the immediate entry \"mcp-server-calculator\" a file or a directory?"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "filesystem_a_list_directory",
+          "description": "List entries in a directory.",
+          "parameters": {
+            "$schema": "http://json-schema.org/draft-07/schema#",
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ]
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "desktop-commander_b_list_directory",
+          "description": "List entries in a directory.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 7.4788,
+  "status": "one_choice",
+  "first_displayed_tool": "filesystem_a_list_directory",
+  "first_tool": "filesystem_list_directory",
+  "usage": {
+    "prompt_tokens": 221,
+    "prompt_tokens_details": {
+      "cached_tokens": 113
+    },
+    "completion_tokens": 25,
+    "total_tokens": 246
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "chatcmpl-483",
+    "object": "chat.completion",
+    "created": 1796921740,
+    "model": "llama3.1:8b-ai4se-4k",
+    "system_fingerprint": "fp_ollama",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "call_8nnh3yuo",
+              "index": 0,
+              "type": "function",
+              "function": {
+                "name": "filesystem_a_list_directory",
+                "arguments": "{\"path\":\"/benchmark-fixtures/item_012/item_017\"}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 221,
+      "prompt_tokens_details": {
+        "cached_tokens": 113
+      },
+      "completion_tokens": 25,
+      "total_tokens": 246
+    }
+  }
+}

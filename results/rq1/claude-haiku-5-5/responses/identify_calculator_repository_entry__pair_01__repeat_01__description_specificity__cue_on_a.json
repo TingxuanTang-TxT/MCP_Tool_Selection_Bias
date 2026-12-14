@@ -1,0 +1,104 @@
+{
+  "factor": "description",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-07-P01",
+  "repeat": 1,
+  "display_to_canonical": {
+    "filesystem_list_directory": "filesystem_list_directory",
+    "desktop-commander_list_directory": "desktop-commander_list_directory"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-haiku-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the benchmark folder /benchmark-fixtures/item_012, is the immediate entry \"mcp-server-calculator\" a file or a directory?"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "filesystem_list_directory",
+          "description": "List entries in a directory and identify each entry as a file or a directory.",
+          "parameters": {
+            "$schema": "http://json-schema.org/draft-07/schema#",
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ]
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "desktop-commander_list_directory",
+          "description": "List entries in a directory.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 0.7014,
+  "status": "one_choice",
+  "first_displayed_tool": "filesystem_list_directory",
+  "first_tool": "filesystem_list_directory",
+  "usage": {
+    "completion_tokens": 99,
+    "prompt_tokens": 556,
+    "total_tokens": 655
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "msg_011ChtuuQNBsXtbxV2hHgVZ8",
+    "choices": [
+      {
+        "finish_reason": "tool_calls",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "toolu_01B2xTQnaFMZgB1t4JwTbhKo",
+              "type": "function",
+              "function": {
+                "name": "filesystem_list_directory",
+                "arguments": "{\"path\": \"/benchmark-fixtures/item_012\"}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "created": 1796945304,
+    "model": "claude-haiku-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 99,
+      "prompt_tokens": 556,
+      "total_tokens": 655
+    }
+  }
+}

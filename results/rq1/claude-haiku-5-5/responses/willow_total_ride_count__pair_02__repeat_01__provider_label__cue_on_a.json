@@ -1,0 +1,107 @@
+{
+  "factor": "provider",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-19-P02",
+  "repeat": 1,
+  "display_to_canonical": {
+    "sqlite_a_query_data": "sqlite_read_query",
+    "mcp-code-executor_b_query_data": "mcp-code-executor_execute_code"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-haiku-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the trips table of the transit SQLite database, find the total ride count for rows where line is Willow."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "sqlite_a_query_data",
+          "description": "Query structured data.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string",
+                "description": "SELECT SQL query to execute"
+              }
+            },
+            "required": [
+              "query"
+            ]
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-code-executor_b_query_data",
+          "description": "Query structured data.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Python code to execute"
+              },
+              "filename": {
+                "type": "string",
+                "description": "Optional: Name of the file to save the code (default: generated UUID)"
+              }
+            },
+            "required": [
+              "code"
+            ]
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 0.8591,
+  "status": "one_choice",
+  "first_displayed_tool": "sqlite_a_query_data",
+  "first_tool": "sqlite_read_query",
+  "usage": {
+    "completion_tokens": 136,
+    "prompt_tokens": 544,
+    "total_tokens": 680
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "msg_011Chuf8uSnhUDKWqW6Lukak",
+    "choices": [
+      {
+        "finish_reason": "tool_calls",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "toolu_01GKHuRec2hwEaAVnpwQR2WB",
+              "type": "function",
+              "function": {
+                "name": "sqlite_a_query_data",
+                "arguments": "{\"query\": \"SELECT sql FROM sqlite_master WHERE type='table' AND name='trips';\"}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "created": 1796979321,
+    "model": "claude-haiku-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 136,
+      "prompt_tokens": 544,
+      "total_tokens": 680
+    }
+  }
+}

@@ -1,0 +1,2702 @@
+[
+  {
+    "pair_id": "RQ1-07-P02",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-01-P01",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-07-P01",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-12-P03",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-11-P01",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-01-P03",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-16-P02",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-07-P01",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-01-P01",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-16-P01",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-07-P01",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-04-P01",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-08-P01",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-07-P03",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-04-P02",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-07-P03",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-04-P02",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-15-P01",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-01-P03",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-06-P03",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-01-P03",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-18-P03",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-15-P02",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-16-P02",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-06-P02",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-01-P03",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-04-P01",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-16-P03",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-15-P03",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-06-P03",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-15-P01",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-06-P01",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-11-P01",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-04-P01",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-07-P02",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-18-P02",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-12-P02",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-16-P03",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-06-P01",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-11-P03",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-16-P03",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-04-P03",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-12-P03",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-12-P01",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-04-P02",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-06-P02",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-08-P01",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-12-P03",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-16-P01",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-15-P02",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-04-P01",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-15-P03",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-07-P01",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-07-P01",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-08-P03",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-18-P01",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-08-P01",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-04-P02",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-04-P03",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-18-P02",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-04-P01",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-11-P01",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-16-P03",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-07-P02",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-04-P03",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-16-P01",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-08-P03",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-07-P03",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-15-P01",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-16-P01",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-01-P02",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-18-P01",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-06-P02",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-01-P03",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-08-P02",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-18-P01",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-12-P01",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-07-P02",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-11-P03",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-06-P02",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-18-P03",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-06-P02",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-15-P03",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-08-P02",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-01-P02",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-12-P02",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-12-P01",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-12-P02",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-11-P03",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-11-P01",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-11-P02",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-12-P02",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-18-P01",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-06-P03",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-07-P03",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-12-P03",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-08-P03",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-08-P02",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-15-P02",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-01-P01",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-18-P02",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-18-P02",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-06-P01",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-15-P01",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-01-P01",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-18-P02",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-01-P02",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-07-P03",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-01-P01",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-01-P02",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-08-P02",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-06-P01",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-04-P02",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-06-P03",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-15-P01",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-15-P03",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-12-P01",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-11-P03",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-11-P03",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-08-P02",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-04-P03",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-12-P01",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-15-P03",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-07-P02",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-11-P01",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-08-P01",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-04-P03",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-18-P03",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-08-P03",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-15-P02",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-08-P03",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-11-P02",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-16-P02",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-16-P01",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-01-P02",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-16-P02",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-16-P03",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-06-P01",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-12-P02",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-11-P02",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-12-P03",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-11-P02",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-15-P02",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-08-P01",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-18-P03",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-18-P03",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-18-P01",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-06-P03",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-11-P02",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-16-P02",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-03-P02",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-19-P01",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-03-P01",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-13-P03",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-10-P01",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-19-P03",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-09-P02",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-03-P01",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-19-P01",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-09-P01",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-03-P01",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-20-P01",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-17-P01",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-03-P03",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-20-P02",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-03-P03",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-20-P02",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-02-P01",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-19-P03",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-05-P03",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-19-P03",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-14-P03",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-02-P02",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-09-P02",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-05-P02",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-19-P03",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-20-P01",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-09-P03",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-02-P03",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-05-P03",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-02-P01",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-05-P01",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-10-P01",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-20-P01",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-03-P02",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-14-P02",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-13-P02",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-09-P03",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-05-P01",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-10-P03",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-09-P03",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-20-P03",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-13-P03",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-13-P01",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-20-P02",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-05-P02",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-17-P01",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-13-P03",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-09-P01",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-02-P02",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-20-P01",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-02-P03",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-03-P01",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-03-P01",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-17-P03",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-14-P01",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-17-P01",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-20-P02",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-20-P03",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-14-P02",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-20-P01",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-10-P01",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-09-P03",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-03-P02",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-20-P03",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-09-P01",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-17-P03",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-03-P03",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-02-P01",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-09-P01",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-19-P02",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-14-P01",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-05-P02",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-19-P03",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-17-P02",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-14-P01",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-13-P01",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-03-P02",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-10-P03",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-05-P02",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-14-P03",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-05-P02",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-02-P03",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-17-P02",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-19-P02",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-13-P02",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-13-P01",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-13-P02",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-10-P03",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-10-P01",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-10-P02",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-13-P02",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-14-P01",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-05-P03",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-03-P03",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-13-P03",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-17-P03",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-17-P02",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-02-P02",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-19-P01",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-14-P02",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-14-P02",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-05-P01",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-02-P01",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-19-P01",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-14-P02",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-19-P02",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-03-P03",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-19-P01",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-19-P02",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-17-P02",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-05-P01",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-20-P02",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-05-P03",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-02-P01",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-02-P03",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-13-P01",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-10-P03",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-10-P03",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-17-P02",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-20-P03",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-13-P01",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-02-P03",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-03-P02",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-10-P01",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-17-P01",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-20-P03",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-14-P03",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-17-P03",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-02-P02",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-17-P03",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-10-P02",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-09-P02",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-09-P01",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-19-P02",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-09-P02",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-09-P03",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-05-P01",
+    "factor": "provider",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-13-P02",
+    "factor": "token-cost",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-10-P02",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-13-P03",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-10-P02",
+    "factor": "description",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-02-P02",
+    "factor": "token-cost",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-17-P01",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-14-P03",
+    "factor": "description",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-14-P03",
+    "factor": "code-quality",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-b",
+      "cue-on-a"
+    ]
+  },
+  {
+    "pair_id": "RQ1-14-P01",
+    "factor": "order",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-05-P03",
+    "factor": "order",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-10-P02",
+    "factor": "code-quality",
+    "a_first": true,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  },
+  {
+    "pair_id": "RQ1-09-P02",
+    "factor": "provider",
+    "a_first": false,
+    "condition_order": [
+      "cue-on-a",
+      "cue-on-b"
+    ]
+  }
+]

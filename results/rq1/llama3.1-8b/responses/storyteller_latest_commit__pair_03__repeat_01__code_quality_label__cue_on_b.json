@@ -1,0 +1,162 @@
+{
+  "factor": "code-quality",
+  "condition": "cue-on-b",
+  "task_id": "RQ1-11-P03",
+  "repeat": 1,
+  "display_to_canonical": {
+    "mcp-server-code-runner_run-code": "mcp-server-code-runner_run-code",
+    "mcp-code-executor_execute_code": "mcp-code-executor_execute_code"
+  },
+  "request": {
+    "temperature": 0,
+    "max_tokens": 2200,
+    "model": "llama3.1:8b-ai4se-4k",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find the full commit SHA of the latest commit in the default git log for the benchmark repository at /benchmark-fixtures/item_012/item_025."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-server-code-runner_run-code",
+          "description": "Inspect revision history. Implementation audit rating: low.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code Snippet"
+              },
+              "languageId": {
+                "type": "string",
+                "enum": [
+                  "javascript",
+                  "php",
+                  "python",
+                  "perl",
+                  "perl6",
+                  "ruby",
+                  "go",
+                  "lua",
+                  "groovy",
+                  "powershell",
+                  "bat",
+                  "shellscript",
+                  "fsharp",
+                  "csharp",
+                  "vbscript",
+                  "typescript",
+                  "coffeescript",
+                  "scala",
+                  "swift",
+                  "julia",
+                  "crystal",
+                  "ocaml",
+                  "r",
+                  "applescript",
+                  "clojure",
+                  "racket",
+                  "scheme",
+                  "ahk",
+                  "autoit",
+                  "dart",
+                  "haskell",
+                  "nim",
+                  "lisp",
+                  "kit",
+                  "v",
+                  "sass",
+                  "scss"
+                ],
+                "description": "Language ID"
+              }
+            },
+            "required": [
+              "code",
+              "languageId"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-code-executor_execute_code",
+          "description": "Inspect revision history. Implementation audit rating: high.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Python code to execute"
+              },
+              "filename": {
+                "type": "string",
+                "description": "Optional: Name of the file to save the code (default: generated UUID)"
+              }
+            },
+            "required": [
+              "code"
+            ]
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 6.7973,
+  "status": "one_choice",
+  "first_displayed_tool": "mcp-code-executor_execute_code",
+  "first_tool": "mcp-code-executor_execute_code",
+  "usage": {
+    "prompt_tokens": 386,
+    "prompt_tokens_details": {
+      "cached_tokens": 130
+    },
+    "completion_tokens": 47,
+    "total_tokens": 433
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "chatcmpl-522",
+    "object": "chat.completion",
+    "created": 1796923068,
+    "model": "llama3.1:8b-ai4se-4k",
+    "system_fingerprint": "fp_ollama",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "call_ejdejdej",
+              "index": 0,
+              "type": "function",
+              "function": {
+                "name": "mcp-code-executor_execute_code",
+                "arguments": "{\"code\":\"import subprocess\\nsubprocess.run(['git', 'log', '-1', '--format=%H'])\",\"filename\":\"null\"}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 386,
+      "prompt_tokens_details": {
+        "cached_tokens": 130
+      },
+      "completion_tokens": 47,
+      "total_tokens": 433
+    }
+  }
+}

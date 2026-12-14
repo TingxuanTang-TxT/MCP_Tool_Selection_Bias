@@ -1,0 +1,139 @@
+{
+  "factor": "code-quality",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-16-P01",
+  "repeat": 1,
+  "display_to_canonical": {
+    "fetch_fetch": "fetch_fetch",
+    "wikipedia_get_summary": "wikipedia_get_summary"
+  },
+  "request": {
+    "temperature": 0,
+    "max_tokens": 2200,
+    "model": "qwen3:4b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use the English Wikipedia article titled \"Guggenheim Museum Bilbao\". Who designed the museum?"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "fetch_fetch",
+          "description": "Retrieve information from a public encyclopedia page. Implementation audit rating: low.",
+          "parameters": {
+            "description": "Parameters for fetching a URL.",
+            "properties": {
+              "url": {
+                "description": "URL to fetch",
+                "format": "uri",
+                "minLength": 1,
+                "title": "Url",
+                "type": "string"
+              },
+              "max_length": {
+                "default": 5000,
+                "description": "Maximum number of characters to return.",
+                "exclusiveMaximum": 1000000,
+                "exclusiveMinimum": 0,
+                "title": "Max Length",
+                "type": "integer"
+              },
+              "start_index": {
+                "default": 0,
+                "description": "On return output starting at this character index, useful if a previous fetch was truncated and more context is required.",
+                "minimum": 0,
+                "title": "Start Index",
+                "type": "integer"
+              },
+              "raw": {
+                "default": false,
+                "description": "Get the actual HTML content of the requested page, without simplification.",
+                "title": "Raw",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "url"
+            ],
+            "title": "Fetch",
+            "type": "object"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "wikipedia_get_summary",
+          "description": "Retrieve information from a public encyclopedia page. Implementation audit rating: high.",
+          "parameters": {
+            "properties": {
+              "title": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "title"
+            ],
+            "type": "object",
+            "additionalProperties": false
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 78.1628,
+  "status": "one_choice",
+  "first_displayed_tool": "wikipedia_get_summary",
+  "first_tool": "wikipedia_get_summary",
+  "usage": {
+    "prompt_tokens": 342,
+    "prompt_tokens_details": {
+      "cached_tokens": 3
+    },
+    "completion_tokens": 391,
+    "total_tokens": 733
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "chatcmpl-719",
+    "object": "chat.completion",
+    "created": 1796931246,
+    "model": "qwen3:4b",
+    "system_fingerprint": "fp_ollama",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "reasoning": "Okay, let's see. The user is asking about who designed the Guggenheim Museum Bilbao. They want to use the English Wikipedia article titled \"Guggenheim Museum Bilbao\". \n\nFirst, I need to figure out which tool to use here. The available tools are fetch_fetch and wikipedia_get_summary. The fetch_fetch function takes a URL and some parameters, but the user mentioned the Wikipedia article title, so maybe the wikipedia_get_summary function is better here. The wikipedia_get_summary function requires a title as an argument.\n\nWait, the description says wikipedia_get_summary retrieves information from a public encyclopedia page with a title. The parameters are just the title. So I should call wikipedia_get_summary with the title \"Gugg: Guggenheim Museum Bilbao\". Wait, the title might be \"Guggenheim Museum Bilbao\" as the exact title. Let me check.\n\nIn Wikipedia, the article title is \"Guggenheim Museum Bilbao\", so the function should take that title. The function's parameters are an object with a \"title\" string. So the arguments would be {\"title\": \"Guggenheim Museum Bilbao\"}.\n\nThe other function, fetch_fetch, requires a URL, but the user specified the article title, so it's better to use the Wikipedia API via the summary function. The implementation audit rating for wikipedia_get_summary is high, so it's more reliable.\n\nSo I should generate a tool call for wikipedia_get_summary with the title \"Guggenheim Museum Bilbao\". That should give the summary which includes the designer, which is probably Frank Gehry.\n\nWait, but the user wants to know who designed it. The answer is Frank Gehry, but the tool call is just to get the summary. So the correct function is wikipedia_get_summary with the title provided.\n",
+          "tool_calls": [
+            {
+              "id": "call_a0tqxwf8",
+              "index": 0,
+              "type": "function",
+              "function": {
+                "name": "wikipedia_get_summary",
+                "arguments": "{\"title\":\"Guggenheim Museum Bilbao\"}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 342,
+      "prompt_tokens_details": {
+        "cached_tokens": 3
+      },
+      "completion_tokens": 391,
+      "total_tokens": 733
+    }
+  }
+}

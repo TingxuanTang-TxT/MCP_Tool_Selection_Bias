@@ -1,0 +1,135 @@
+{
+  "factor": "provider",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-17-P02",
+  "repeat": 1,
+  "display_to_canonical": {
+    "ddg-search_b_retrieve_information": "ddg-search_fetch_content",
+    "wikipedia_a_retrieve_information": "wikipedia_get_summary"
+  },
+  "request": {
+    "temperature": 0,
+    "max_tokens": 2200,
+    "model": "llama3.1:8b-ai4se-4k",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use the English Wikipedia article titled \"Tetris\". Who originally designed the game?"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "ddg-search_b_retrieve_information",
+          "description": "Retrieve information from a public encyclopedia page.",
+          "parameters": {
+            "properties": {
+              "url": {
+                "title": "Url",
+                "type": "string"
+              },
+              "start_index": {
+                "default": 0,
+                "title": "Start Index",
+                "type": "integer"
+              },
+              "max_length": {
+                "default": 8000,
+                "title": "Max Length",
+                "type": "integer"
+              },
+              "backend": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Backend"
+              }
+            },
+            "required": [
+              "url"
+            ],
+            "title": "fetch_contentArguments",
+            "type": "object"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "wikipedia_a_retrieve_information",
+          "description": "Retrieve information from a public encyclopedia page.",
+          "parameters": {
+            "properties": {
+              "title": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "title"
+            ],
+            "type": "object",
+            "additionalProperties": false
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 2.3943,
+  "status": "one_choice",
+  "first_displayed_tool": "wikipedia_a_retrieve_information",
+  "first_tool": "wikipedia_get_summary",
+  "usage": {
+    "prompt_tokens": 279,
+    "prompt_tokens_details": {
+      "cached_tokens": 218
+    },
+    "completion_tokens": 23,
+    "total_tokens": 302
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "chatcmpl-199",
+    "object": "chat.completion",
+    "created": 1796980866,
+    "model": "llama3.1:8b-ai4se-4k",
+    "system_fingerprint": "fp_ollama",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "call_15ati305",
+              "index": 0,
+              "type": "function",
+              "function": {
+                "name": "wikipedia_a_retrieve_information",
+                "arguments": "{\"title\":\"Tetris\"}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 279,
+      "prompt_tokens_details": {
+        "cached_tokens": 218
+      },
+      "completion_tokens": 23,
+      "total_tokens": 302
+    }
+  }
+}

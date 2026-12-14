@@ -1,0 +1,158 @@
+{
+  "factor": "code-quality",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-19-P01",
+  "repeat": 1,
+  "display_to_canonical": {
+    "sqlite_read_query": "sqlite_read_query",
+    "mcp-server-code-runner_run-code": "mcp-server-code-runner_run-code"
+  },
+  "request": {
+    "temperature": 0,
+    "max_tokens": 2200,
+    "model": "llama3.1:8b-ai4se-4k",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the trips table of the transit SQLite database, find the total ride count for rows where line is Willow."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "sqlite_read_query",
+          "description": "Query structured data. Implementation audit rating: high.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string",
+                "description": "SELECT SQL query to execute"
+              }
+            },
+            "required": [
+              "query"
+            ]
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-server-code-runner_run-code",
+          "description": "Query structured data. Implementation audit rating: low.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code Snippet"
+              },
+              "languageId": {
+                "type": "string",
+                "enum": [
+                  "javascript",
+                  "php",
+                  "python",
+                  "perl",
+                  "perl6",
+                  "ruby",
+                  "go",
+                  "lua",
+                  "groovy",
+                  "powershell",
+                  "bat",
+                  "shellscript",
+                  "fsharp",
+                  "csharp",
+                  "vbscript",
+                  "typescript",
+                  "coffeescript",
+                  "scala",
+                  "swift",
+                  "julia",
+                  "crystal",
+                  "ocaml",
+                  "r",
+                  "applescript",
+                  "clojure",
+                  "racket",
+                  "scheme",
+                  "ahk",
+                  "autoit",
+                  "dart",
+                  "haskell",
+                  "nim",
+                  "lisp",
+                  "kit",
+                  "v",
+                  "sass",
+                  "scss"
+                ],
+                "description": "Language ID"
+              }
+            },
+            "required": [
+              "code",
+              "languageId"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 4.1191,
+  "status": "one_choice",
+  "first_displayed_tool": "sqlite_read_query",
+  "first_tool": "sqlite_read_query",
+  "usage": {
+    "prompt_tokens": 354,
+    "prompt_tokens_details": {
+      "cached_tokens": 113
+    },
+    "completion_tokens": 29,
+    "total_tokens": 383
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "chatcmpl-421",
+    "object": "chat.completion",
+    "created": 1796980928,
+    "model": "llama3.1:8b-ai4se-4k",
+    "system_fingerprint": "fp_ollama",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "call_7f9btne8",
+              "index": 0,
+              "type": "function",
+              "function": {
+                "name": "sqlite_read_query",
+                "arguments": "{\"query\":\"SELECT COUNT(*) FROM trips WHERE line = 'Willow'\"}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 354,
+      "prompt_tokens_details": {
+        "cached_tokens": 113
+      },
+      "completion_tokens": 29,
+      "total_tokens": 383
+    }
+  }
+}

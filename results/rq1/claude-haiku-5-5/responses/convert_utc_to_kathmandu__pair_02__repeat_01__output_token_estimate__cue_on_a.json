@@ -1,0 +1,121 @@
+{
+  "factor": "token-cost",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-20-P02",
+  "repeat": 1,
+  "display_to_canonical": {
+    "mcp-code-executor_execute_code": "mcp-code-executor_execute_code",
+    "time_convert_time": "time_convert_time"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-haiku-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Convert 02:10 from Etc/UTC to Asia/Kathmandu. Give the target time in 24-hour HH:MM format."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-code-executor_execute_code",
+          "description": "Convert a time between time zones. Estimated output: 1,000 tokens.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Python code to execute"
+              },
+              "filename": {
+                "type": "string",
+                "description": "Optional: Name of the file to save the code (default: generated UUID)"
+              }
+            },
+            "required": [
+              "code"
+            ]
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "time_convert_time",
+          "description": "Convert a time between time zones. Estimated output: 100 tokens.",
+          "parameters": {
+            "properties": {
+              "source_timezone": {
+                "default": "Etc/UTC",
+                "description": "Source IANA timezone name (e.g., 'America/New_York', 'Europe/London'). Optional: defaults to the server's local timezone, 'Etc/UTC', when omitted.",
+                "title": "Source Timezone",
+                "type": "string"
+              },
+              "time": {
+                "description": "Time to convert in 24-hour format (HH:MM)",
+                "title": "Time",
+                "type": "string"
+              },
+              "target_timezone": {
+                "default": "Etc/UTC",
+                "description": "Target IANA timezone name (e.g., 'Asia/Tokyo', 'America/San_Francisco'). Optional: defaults to the server's local timezone, 'Etc/UTC', when omitted.",
+                "title": "Target Timezone",
+                "type": "string"
+              }
+            },
+            "required": [
+              "time"
+            ],
+            "type": "object",
+            "title": "convert_timeArguments"
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 0.6353,
+  "status": "one_choice",
+  "first_displayed_tool": "time_convert_time",
+  "first_tool": "time_convert_time",
+  "usage": {
+    "completion_tokens": 117,
+    "prompt_tokens": 837,
+    "total_tokens": 954
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "msg_011ChuesM6wB15ToPkK2Gjwb",
+    "choices": [
+      {
+        "finish_reason": "tool_calls",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "toolu_01Xy8ymovH7i75BVeMy4YoED",
+              "type": "function",
+              "function": {
+                "name": "time_convert_time",
+                "arguments": "{\"time\": \"02:10\", \"source_timezone\": \"Etc/UTC\", \"target_timezone\": \"Asia/Kathmandu\"}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "created": 1796979110,
+    "model": "claude-haiku-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 117,
+      "prompt_tokens": 837,
+      "total_tokens": 954
+    }
+  }
+}

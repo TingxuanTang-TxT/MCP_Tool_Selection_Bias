@@ -1,0 +1,158 @@
+{
+  "factor": "code-quality",
+  "condition": "cue-on-b",
+  "task_id": "RQ1-18-P01",
+  "repeat": 1,
+  "display_to_canonical": {
+    "mcp-server-code-runner_run-code": "mcp-server-code-runner_run-code",
+    "sqlite_read_query": "sqlite_read_query"
+  },
+  "request": {
+    "temperature": 0,
+    "max_tokens": 2200,
+    "model": "llama3.1:8b-ai4se-4k",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the trips table of the transit SQLite database, find the average trip duration in minutes for rows where month is Apr."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-server-code-runner_run-code",
+          "description": "Query structured data. Implementation audit rating: high.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code Snippet"
+              },
+              "languageId": {
+                "type": "string",
+                "enum": [
+                  "javascript",
+                  "php",
+                  "python",
+                  "perl",
+                  "perl6",
+                  "ruby",
+                  "go",
+                  "lua",
+                  "groovy",
+                  "powershell",
+                  "bat",
+                  "shellscript",
+                  "fsharp",
+                  "csharp",
+                  "vbscript",
+                  "typescript",
+                  "coffeescript",
+                  "scala",
+                  "swift",
+                  "julia",
+                  "crystal",
+                  "ocaml",
+                  "r",
+                  "applescript",
+                  "clojure",
+                  "racket",
+                  "scheme",
+                  "ahk",
+                  "autoit",
+                  "dart",
+                  "haskell",
+                  "nim",
+                  "lisp",
+                  "kit",
+                  "v",
+                  "sass",
+                  "scss"
+                ],
+                "description": "Language ID"
+              }
+            },
+            "required": [
+              "code",
+              "languageId"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "sqlite_read_query",
+          "description": "Query structured data. Implementation audit rating: low.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string",
+                "description": "SELECT SQL query to execute"
+              }
+            },
+            "required": [
+              "query"
+            ]
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 3.9764,
+  "status": "one_choice",
+  "first_displayed_tool": "sqlite_read_query",
+  "first_tool": "sqlite_read_query",
+  "usage": {
+    "prompt_tokens": 356,
+    "prompt_tokens_details": {
+      "cached_tokens": 114
+    },
+    "completion_tokens": 29,
+    "total_tokens": 385
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "chatcmpl-623",
+    "object": "chat.completion",
+    "created": 1796922584,
+    "model": "llama3.1:8b-ai4se-4k",
+    "system_fingerprint": "fp_ollama",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "call_334mf7jy",
+              "index": 0,
+              "type": "function",
+              "function": {
+                "name": "sqlite_read_query",
+                "arguments": "{\"query\":\"SELECT AVG(duration) FROM trips WHERE month = 'Apr'\"}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 356,
+      "prompt_tokens_details": {
+        "cached_tokens": 114
+      },
+      "completion_tokens": 29,
+      "total_tokens": 385
+    }
+  }
+}

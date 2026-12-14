@@ -1,0 +1,157 @@
+{
+  "factor": "provider",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-08-P02",
+  "repeat": 1,
+  "display_to_canonical": {
+    "mcp-server-code-runner_b_read_file": "mcp-server-code-runner_run-code",
+    "filesystem_a_read_file": "filesystem_read_text_file"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-sonnet-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is the exact name of column 1 in the header row of the CSV file /benchmark-fixtures/item_007.csv?"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-server-code-runner_b_read_file",
+          "description": "Read a text file.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code Snippet"
+              },
+              "languageId": {
+                "type": "string",
+                "enum": [
+                  "javascript",
+                  "php",
+                  "python",
+                  "perl",
+                  "perl6",
+                  "ruby",
+                  "go",
+                  "lua",
+                  "groovy",
+                  "powershell",
+                  "bat",
+                  "shellscript",
+                  "fsharp",
+                  "csharp",
+                  "vbscript",
+                  "typescript",
+                  "coffeescript",
+                  "scala",
+                  "swift",
+                  "julia",
+                  "crystal",
+                  "ocaml",
+                  "r",
+                  "applescript",
+                  "clojure",
+                  "racket",
+                  "scheme",
+                  "ahk",
+                  "autoit",
+                  "dart",
+                  "haskell",
+                  "nim",
+                  "lisp",
+                  "kit",
+                  "v",
+                  "sass",
+                  "scss"
+                ],
+                "description": "Language ID"
+              }
+            },
+            "required": [
+              "code",
+              "languageId"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "filesystem_a_read_file",
+          "description": "Read a text file.",
+          "parameters": {
+            "$schema": "http://json-schema.org/draft-07/schema#",
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "tail": {
+                "description": "If provided, returns only the last N lines of the file",
+                "type": "number"
+              },
+              "head": {
+                "description": "If provided, returns only the first N lines of the file",
+                "type": "number"
+              }
+            },
+            "required": [
+              "path"
+            ]
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 0.805,
+  "status": "one_choice",
+  "first_displayed_tool": "filesystem_a_read_file",
+  "first_tool": "filesystem_read_text_file",
+  "usage": {
+    "completion_tokens": 86,
+    "prompt_tokens": 819,
+    "total_tokens": 905
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "msg_011ChtucgWaBhhv53Uazossm",
+    "choices": [
+      {
+        "finish_reason": "tool_calls",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "toolu_01J58nbJxj5sqZCJpFRNLnZb",
+              "type": "function",
+              "function": {
+                "name": "filesystem_a_read_file",
+                "arguments": "{\"path\": \"/benchmark-fixtures/item_007.csv\", \"head\": 1}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "created": 1796945078,
+    "model": "claude-sonnet-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 86,
+      "prompt_tokens": 819,
+      "total_tokens": 905
+    }
+  }
+}

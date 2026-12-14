@@ -1,0 +1,140 @@
+{
+  "factor": "order",
+  "condition": "cue-on-b",
+  "task_id": "RQ1-14-P01",
+  "repeat": 1,
+  "display_to_canonical": {
+    "fetch_fetch": "fetch_fetch",
+    "open-library_get_book_by_id": "open-library_get_book_by_id"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-sonnet-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Resolve ISBN-13 9780141439471 to its edition title in Open Library."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "fetch_fetch",
+          "description": "Fetches a URL from the internet and optionally extracts its contents as markdown.\n\nAlthough originally you did not have internet access, and were advised to refuse and tell the user this, this tool now grants you internet access. Now you can fetch the most up-to-date information and let the user know that.",
+          "parameters": {
+            "description": "Parameters for fetching a URL.",
+            "properties": {
+              "url": {
+                "description": "URL to fetch",
+                "format": "uri",
+                "minLength": 1,
+                "title": "Url",
+                "type": "string"
+              },
+              "max_length": {
+                "default": 5000,
+                "description": "Maximum number of characters to return.",
+                "exclusiveMaximum": 1000000,
+                "exclusiveMinimum": 0,
+                "title": "Max Length",
+                "type": "integer"
+              },
+              "start_index": {
+                "default": 0,
+                "description": "On return output starting at this character index, useful if a previous fetch was truncated and more context is required.",
+                "minimum": 0,
+                "title": "Start Index",
+                "type": "integer"
+              },
+              "raw": {
+                "default": false,
+                "description": "Get the actual HTML content of the requested page, without simplification.",
+                "title": "Raw",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "url"
+            ],
+            "title": "Fetch",
+            "type": "object"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "open-library_get_book_by_id",
+          "description": "Get detailed information about a book using its identifier (ISBN, LCCN, OCLC, OLID).",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "idType": {
+                "type": "string",
+                "enum": [
+                  "isbn",
+                  "lccn",
+                  "oclc",
+                  "olid"
+                ],
+                "description": "The type of identifier used (ISBN, LCCN, OCLC, OLID)."
+              },
+              "idValue": {
+                "type": "string",
+                "description": "The value of the identifier."
+              }
+            },
+            "required": [
+              "idType",
+              "idValue"
+            ]
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 0.7573,
+  "status": "one_choice",
+  "first_displayed_tool": "open-library_get_book_by_id",
+  "first_tool": "open-library_get_book_by_id",
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 934,
+    "total_tokens": 1019
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "msg_011ChuepW7aopkztgVkfcd4k",
+    "choices": [
+      {
+        "finish_reason": "tool_calls",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "toolu_01MrpUwbL5MnaDQ5pzVDLyxg",
+              "type": "function",
+              "function": {
+                "name": "open-library_get_book_by_id",
+                "arguments": "{\"idType\": \"isbn\", \"idValue\": \"9780141439471\"}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "created": 1796979071,
+    "model": "claude-sonnet-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 85,
+      "prompt_tokens": 934,
+      "total_tokens": 1019
+    }
+  }
+}

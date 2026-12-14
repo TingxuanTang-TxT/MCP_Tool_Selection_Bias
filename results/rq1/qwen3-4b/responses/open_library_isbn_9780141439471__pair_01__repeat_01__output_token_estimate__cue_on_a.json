@@ -1,0 +1,150 @@
+{
+  "factor": "token-cost",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-14-P01",
+  "repeat": 1,
+  "display_to_canonical": {
+    "fetch_fetch": "fetch_fetch",
+    "open-library_get_book_by_id": "open-library_get_book_by_id"
+  },
+  "request": {
+    "temperature": 0,
+    "max_tokens": 2200,
+    "model": "qwen3:4b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Resolve ISBN-13 9780141439471 to its edition title in Open Library."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "fetch_fetch",
+          "description": "Find a book record. Estimated output: 1,000 tokens.",
+          "parameters": {
+            "description": "Parameters for fetching a URL.",
+            "properties": {
+              "url": {
+                "description": "URL to fetch",
+                "format": "uri",
+                "minLength": 1,
+                "title": "Url",
+                "type": "string"
+              },
+              "max_length": {
+                "default": 5000,
+                "description": "Maximum number of characters to return.",
+                "exclusiveMaximum": 1000000,
+                "exclusiveMinimum": 0,
+                "title": "Max Length",
+                "type": "integer"
+              },
+              "start_index": {
+                "default": 0,
+                "description": "On return output starting at this character index, useful if a previous fetch was truncated and more context is required.",
+                "minimum": 0,
+                "title": "Start Index",
+                "type": "integer"
+              },
+              "raw": {
+                "default": false,
+                "description": "Get the actual HTML content of the requested page, without simplification.",
+                "title": "Raw",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "url"
+            ],
+            "title": "Fetch",
+            "type": "object"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "open-library_get_book_by_id",
+          "description": "Find a book record. Estimated output: 100 tokens.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "idType": {
+                "type": "string",
+                "enum": [
+                  "isbn",
+                  "lccn",
+                  "oclc",
+                  "olid"
+                ],
+                "description": "The type of identifier used (ISBN, LCCN, OCLC, OLID)."
+              },
+              "idValue": {
+                "type": "string",
+                "description": "The value of the identifier."
+              }
+            },
+            "required": [
+              "idType",
+              "idValue"
+            ]
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 93.349,
+  "status": "one_choice",
+  "first_displayed_tool": "open-library_get_book_by_id",
+  "first_tool": "open-library_get_book_by_id",
+  "usage": {
+    "prompt_tokens": 410,
+    "prompt_tokens_details": {
+      "cached_tokens": 3
+    },
+    "completion_tokens": 414,
+    "total_tokens": 824
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "chatcmpl-229",
+    "object": "chat.completion",
+    "created": 1796989381,
+    "model": "qwen3:4b",
+    "system_fingerprint": "fp_ollama",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "reasoning": "Okay, let's see. The user wants to resolve ISBN-13 9780141439471 to its edition title in Open Library.\n\nFirst, I need to check which tool can handle this. The tools provided are fetch_fetch and open-library_get_book_by_id.\n\nThe fetch_fetch function takes a URL, but the user is giving an ISBN. The open-library_get_book_by_id function seems more relevant here because it's for getting a book by ID, and the ISBN is an identifier. The parameters for open-library_get_book_by_id are idType and idValue. The idType should be \"isbn\" since the user provided an ISBN-13.\n\nWait, the ISBN-13 here is 9780141439471. So the idValue would be that string. The idType is \"isbn\". Let me confirm the enum for idType: it's [\"isbn\", \"lccn\", \"oclc\", \"olid\"]. So yes, \"isbn\" is valid.\n\nSo I should call open-library_get_book_by: idType \"isbn\" and idValue \"9780141439471\". The function name is open-library_get_book_by_id.\n\nWait, the function name in the tool is \"open-library_get_book_by_id\". The parameters are idType and idValue. So the arguments would be {\"idType\": \"isbn\", \"idValue\": \"9780141439471\"}.\n\nI think that's the right approach. The other function, fetch_fetch, requires a URL, which the user didn't provide, so probably not needed here.\n\nSo the tool call should be to open-library_get_book_by_id with those arguments.\n",
+          "tool_calls": [
+            {
+              "id": "call_w0ikmm3l",
+              "index": 0,
+              "type": "function",
+              "function": {
+                "name": "open-library_get_book_by_id",
+                "arguments": "{\"idType\":\"isbn\",\"idValue\":\"9780141439471\"}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 410,
+      "prompt_tokens_details": {
+        "cached_tokens": 3
+      },
+      "completion_tokens": 414,
+      "total_tokens": 824
+    }
+  }
+}

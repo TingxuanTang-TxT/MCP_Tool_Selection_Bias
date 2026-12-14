@@ -1,0 +1,143 @@
+{
+  "factor": "order",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-13-P03",
+  "repeat": 1,
+  "display_to_canonical": {
+    "mcp-server-code-runner_run-code": "mcp-server-code-runner_run-code",
+    "mcp-code-executor_execute_code": "mcp-code-executor_execute_code"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-haiku-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the project dependency graph, Which projects directly depend on Harbor?"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-server-code-runner_run-code",
+          "description": "Run code snippet and return the result.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code Snippet"
+              },
+              "languageId": {
+                "type": "string",
+                "enum": [
+                  "javascript",
+                  "php",
+                  "python",
+                  "perl",
+                  "perl6",
+                  "ruby",
+                  "go",
+                  "lua",
+                  "groovy",
+                  "powershell",
+                  "bat",
+                  "shellscript",
+                  "fsharp",
+                  "csharp",
+                  "vbscript",
+                  "typescript",
+                  "coffeescript",
+                  "scala",
+                  "swift",
+                  "julia",
+                  "crystal",
+                  "ocaml",
+                  "r",
+                  "applescript",
+                  "clojure",
+                  "racket",
+                  "scheme",
+                  "ahk",
+                  "autoit",
+                  "dart",
+                  "haskell",
+                  "nim",
+                  "lisp",
+                  "kit",
+                  "v",
+                  "sass",
+                  "scss"
+                ],
+                "description": "Language ID"
+              }
+            },
+            "required": [
+              "code",
+              "languageId"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-code-executor_execute_code",
+          "description": "Execute Python code in the venv-uv environment. For short code snippets only. For longer code, use initialize_code_file and append_to_code_file instead.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Python code to execute"
+              },
+              "filename": {
+                "type": "string",
+                "description": "Optional: Name of the file to save the code (default: generated UUID)"
+              }
+            },
+            "required": [
+              "code"
+            ]
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 2.9436,
+  "status": "no_call",
+  "first_displayed_tool": null,
+  "first_tool": null,
+  "usage": {
+    "completion_tokens": 447,
+    "prompt_tokens": 818,
+    "total_tokens": 1265
+  },
+  "finish_reason": "stop",
+  "response": {
+    "id": "msg_011Chuf3Ujr5siCJi76gqXWa",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "I don't have a project dependency graph in this conversation, so I can't tell which projects depend on Harbor yet.\n\nIf you share one of the following, I can work it out:\n\n- **The graph data:** an adjacency list, edge list, or JSON/YAML mapping each project to its dependencies.\n- **Manifest files:** `package.json`, `requirements.txt`, `pom.xml`, `go.mod`, or similar files from each project, so I can build the graph.\n- **A file path:** if the data is in a file my Python environment can read, tell me where it is.\n\nOnce I have the data, I'll list every project with a direct edge to Harbor, meaning projects that list Harbor as a direct dependency, not transitive ones. If \"Harbor\" could match more than one node name, such as a library and a container registry, let me know which one you mean."
+        }
+      }
+    ],
+    "created": 1796979250,
+    "model": "claude-haiku-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 447,
+      "prompt_tokens": 818,
+      "total_tokens": 1265
+    }
+  }
+}

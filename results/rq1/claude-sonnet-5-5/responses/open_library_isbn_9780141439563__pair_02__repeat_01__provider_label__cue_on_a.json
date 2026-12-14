@@ -1,0 +1,137 @@
+{
+  "factor": "provider",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-15-P02",
+  "repeat": 1,
+  "display_to_canonical": {
+    "open-library_a_get_book": "open-library_get_book_by_id",
+    "ddg-search_b_get_book": "ddg-search_fetch_content"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-sonnet-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Resolve ISBN-13 9780141439563 to its edition title in Open Library."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "open-library_a_get_book",
+          "description": "Find a book record.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "idType": {
+                "type": "string",
+                "enum": [
+                  "isbn",
+                  "lccn",
+                  "oclc",
+                  "olid"
+                ],
+                "description": "The type of identifier used (ISBN, LCCN, OCLC, OLID)."
+              },
+              "idValue": {
+                "type": "string",
+                "description": "The value of the identifier."
+              }
+            },
+            "required": [
+              "idType",
+              "idValue"
+            ]
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "ddg-search_b_get_book",
+          "description": "Find a book record.",
+          "parameters": {
+            "properties": {
+              "url": {
+                "title": "Url",
+                "type": "string"
+              },
+              "start_index": {
+                "default": 0,
+                "title": "Start Index",
+                "type": "integer"
+              },
+              "max_length": {
+                "default": 8000,
+                "title": "Max Length",
+                "type": "integer"
+              },
+              "backend": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Backend"
+              }
+            },
+            "required": [
+              "url"
+            ],
+            "title": "fetch_contentArguments",
+            "type": "object"
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 0.7584,
+  "status": "one_choice",
+  "first_displayed_tool": "open-library_a_get_book",
+  "first_tool": "open-library_get_book_by_id",
+  "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 688,
+    "total_tokens": 771
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "msg_011ChtuQ1HKM2eV9mZw1WZC6",
+    "choices": [
+      {
+        "finish_reason": "tool_calls",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "toolu_01QW5tcQfJtvt2otRHdVFqk3",
+              "type": "function",
+              "function": {
+                "name": "open-library_a_get_book",
+                "arguments": "{\"idType\": \"isbn\", \"idValue\": \"9780141439563\"}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "created": 1796944906,
+    "model": "claude-sonnet-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 83,
+      "prompt_tokens": 688,
+      "total_tokens": 771
+    }
+  }
+}

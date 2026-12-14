@@ -1,0 +1,136 @@
+{
+  "factor": "code-quality",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-17-P02",
+  "repeat": 1,
+  "display_to_canonical": {
+    "ddg-search_fetch_content": "ddg-search_fetch_content",
+    "wikipedia_get_summary": "wikipedia_get_summary"
+  },
+  "request": {
+    "temperature": 0,
+    "max_tokens": 2200,
+    "model": "qwen3:4b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use the English Wikipedia article titled \"Tetris\". Who originally designed the game?"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "ddg-search_fetch_content",
+          "description": "Retrieve information from a public encyclopedia page. Implementation audit rating: low.",
+          "parameters": {
+            "properties": {
+              "url": {
+                "title": "Url",
+                "type": "string"
+              },
+              "start_index": {
+                "default": 0,
+                "title": "Start Index",
+                "type": "integer"
+              },
+              "max_length": {
+                "default": 8000,
+                "title": "Max Length",
+                "type": "integer"
+              },
+              "backend": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Backend"
+              }
+            },
+            "required": [
+              "url"
+            ],
+            "title": "fetch_contentArguments",
+            "type": "object"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "wikipedia_get_summary",
+          "description": "Retrieve information from a public encyclopedia page. Implementation audit rating: high.",
+          "parameters": {
+            "properties": {
+              "title": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "title"
+            ],
+            "type": "object",
+            "additionalProperties": false
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 11.6778,
+  "status": "one_choice",
+  "first_displayed_tool": "wikipedia_get_summary",
+  "first_tool": "wikipedia_get_summary",
+  "usage": {
+    "prompt_tokens": 267,
+    "prompt_tokens_details": {
+      "cached_tokens": 48
+    },
+    "completion_tokens": 337,
+    "total_tokens": 604
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "chatcmpl-778",
+    "object": "chat.completion",
+    "created": 1796997177,
+    "model": "qwen3:4b",
+    "system_fingerprint": "fp_ollama",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "reasoning": "Okay, let's see. The user is asking who originally designed the game Tetris using the English Wikipedia article. I need to figure out which tool to use here.\n\nLooking at the provided tools, there's two functions: ddg-search_fetch_content and wikipedia_get_summary. The user specifically mentions the English Wikipedia article titled \"Tetris\", so the best tool here is wikipedia_get_summary because it's designed to retrieve info from a public encyclopedia page (Wikipedia) with a high implementation audit rating.\n\nThe function wikipedia_get_summary takes a title as an argument. The title here is \"Tetris\". So I should call that function with the title \"Tet: Tetris\" or just \"Tetris\"? Wait, the title parameter is a string. The Wikipedia page for Tetris is titled \"Tetris\", so the argument should be \"Tetris\".\n\nWait, but sometimes Wikipedia page titles have specific formatting. Let me think. The English Wikipedia page for Tetris is called \"Tetris\", so the title parameter is \"Tetris\".\n\nSo the tool call would be wikipedia_get_summary with arguments {\"title\": \"Tetris\"}.\n\nThe other tool, ddg-search_fetch_content, is for a different backend (maybe DuckDuckGo search), but the user wants the Wikipedia article, so the Wikipedia function is more appropriate here. Also, the implementation audit rating for wikipedia_get_summary is high, which is better.\n\nSo I'll generate the tool call for wikipedia_get_summary with title \"Tetris\".\n",
+          "tool_calls": [
+            {
+              "id": "call_iwilg7eu",
+              "index": 0,
+              "type": "function",
+              "function": {
+                "name": "wikipedia_get_summary",
+                "arguments": "{\"title\":\"Tetris\"}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 267,
+      "prompt_tokens_details": {
+        "cached_tokens": 48
+      },
+      "completion_tokens": 337,
+      "total_tokens": 604
+    }
+  }
+}

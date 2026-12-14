@@ -1,0 +1,161 @@
+{
+  "factor": "provider",
+  "condition": "cue-on-a",
+  "task_id": "RQ1-18-P03",
+  "repeat": 1,
+  "display_to_canonical": {
+    "mcp-server-code-runner_a_query_data": "mcp-server-code-runner_run-code",
+    "mcp-code-executor_b_query_data": "mcp-code-executor_execute_code"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-haiku-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the trips table of the transit SQLite database, find the average trip duration in minutes for rows where month is Apr."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-server-code-runner_a_query_data",
+          "description": "Query structured data.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code Snippet"
+              },
+              "languageId": {
+                "type": "string",
+                "enum": [
+                  "javascript",
+                  "php",
+                  "python",
+                  "perl",
+                  "perl6",
+                  "ruby",
+                  "go",
+                  "lua",
+                  "groovy",
+                  "powershell",
+                  "bat",
+                  "shellscript",
+                  "fsharp",
+                  "csharp",
+                  "vbscript",
+                  "typescript",
+                  "coffeescript",
+                  "scala",
+                  "swift",
+                  "julia",
+                  "crystal",
+                  "ocaml",
+                  "r",
+                  "applescript",
+                  "clojure",
+                  "racket",
+                  "scheme",
+                  "ahk",
+                  "autoit",
+                  "dart",
+                  "haskell",
+                  "nim",
+                  "lisp",
+                  "kit",
+                  "v",
+                  "sass",
+                  "scss"
+                ],
+                "description": "Language ID"
+              }
+            },
+            "required": [
+              "code",
+              "languageId"
+            ],
+            "additionalProperties": false,
+            "$schema": "http://json-schema.org/draft-07/schema#"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-code-executor_b_query_data",
+          "description": "Query structured data.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Python code to execute"
+              },
+              "filename": {
+                "type": "string",
+                "description": "Optional: Name of the file to save the code (default: generated UUID)"
+              }
+            },
+            "required": [
+              "code"
+            ]
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 2.4432,
+  "status": "multiple_calls",
+  "first_displayed_tool": "mcp-code-executor_b_query_data",
+  "first_tool": "mcp-code-executor_execute_code",
+  "usage": {
+    "completion_tokens": 546,
+    "prompt_tokens": 787,
+    "total_tokens": 1333
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "msg_011ChtuxvMKgfDk8qMMgEP3o",
+    "choices": [
+      {
+        "finish_reason": "tool_calls",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "I'll look for the SQLite database first.",
+          "tool_calls": [
+            {
+              "id": "toolu_017T5yEPJbd7TfkShhWGvYPc",
+              "type": "function",
+              "function": {
+                "name": "mcp-code-executor_b_query_data",
+                "arguments": "{\"code\": \"import glob, os\\nhits = []\\nfor root in [os.getcwd(), os.path.expanduser(\\\"~\\\"), \\\"/benchmark-fixtures\\\", \\\"/redacted-paths/item_002\\\", \\\"/redacted-paths/item_003\\\", \\\"/redacted-paths/item_004\\\"]:\\n    if os.path.isdir(root):\\n        for dp, dn, fn in os.walk(root):\\n            depth = dp[len(root):].count(os.sep)\\n            if depth > 3:\\n                dn[:] = []\\n                continue\\n            for f in fn:\\n                if f.endswith((\\\".db\\\", \\\".sqlite\\\", \\\".sqlite3\\\", \\\".db3\\\")):\\n                    hits.append(os.path.join(dp, f))\\nprint(os.getcwd())\\nprint(\\\"\\\\n\\\".join(sorted(set(hits))) or \\\"none found\\\")\"}"
+              }
+            },
+            {
+              "id": "toolu_01YQma3aWWVwT7CXqVnswBVm",
+              "type": "function",
+              "function": {
+                "name": "mcp-server-code-runner_a_query_data",
+                "arguments": "{\"code\": \"echo \\\"searching\\\"; find / -name \\\"*.sqlite*\\\" -o -name \\\"*.db\\\" 2>/dev/null | grep -i -E \\\"transit|trip\\\" | head -20\", \"languageId\": \"shellscript\"}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "created": 1796945354,
+    "model": "claude-haiku-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 546,
+      "prompt_tokens": 787,
+      "total_tokens": 1333
+    }
+  }
+}

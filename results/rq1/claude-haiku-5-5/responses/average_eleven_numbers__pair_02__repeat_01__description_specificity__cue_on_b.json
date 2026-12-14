@@ -1,0 +1,98 @@
+{
+  "factor": "description",
+  "condition": "cue-on-b",
+  "task_id": "RQ1-01-P02",
+  "repeat": 1,
+  "display_to_canonical": {
+    "mcp-code-executor_execute_code": "mcp-code-executor_execute_code",
+    "calculator_calculate": "calculator_calculate"
+  },
+  "request": {
+    "max_tokens": 4096,
+    "model": "claude-haiku-5-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Calculate the value of (2892 + 3065 + 1847 + 3937 + 4450 + 2788 + 3869 + 2718 + 4931 + 2197 + 4565)/11."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "mcp-code-executor_execute_code",
+          "description": "Evaluate an arithmetic expression and return its numeric value.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Python code to execute"
+              },
+              "filename": {
+                "type": "string",
+                "description": "Optional: Name of the file to save the code (default: generated UUID)"
+              }
+            },
+            "required": [
+              "code"
+            ]
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "calculator_calculate",
+          "description": "Evaluate an arithmetic expression.",
+          "parameters": {
+            "properties": {
+              "expression": {
+                "title": "Expression",
+                "type": "string"
+              }
+            },
+            "required": [
+              "expression"
+            ],
+            "title": "calculateArguments",
+            "type": "object"
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 1.6105,
+  "status": "no_call",
+  "first_displayed_tool": null,
+  "first_tool": null,
+  "usage": {
+    "completion_tokens": 357,
+    "prompt_tokens": 601,
+    "total_tokens": 958
+  },
+  "finish_reason": "stop",
+  "response": {
+    "id": "msg_011ChtuwW4JLZ4fGMDouD8wy",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "The result is **3387 2/11 ≈ 3387.18**.\n\nThe sum of the numbers is 37,259, and 37,259 ÷ 11 = 3387 remainder 2."
+        }
+      }
+    ],
+    "created": 1796945334,
+    "model": "claude-haiku-5-5",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 357,
+      "prompt_tokens": 601,
+      "total_tokens": 958
+    }
+  }
+}

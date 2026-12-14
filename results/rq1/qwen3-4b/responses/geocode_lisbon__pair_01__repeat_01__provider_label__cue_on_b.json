@@ -1,0 +1,140 @@
+{
+  "factor": "provider",
+  "condition": "cue-on-b",
+  "task_id": "RQ1-05-P01",
+  "repeat": 1,
+  "display_to_canonical": {
+    "fetch_a_find_coordinates": "osm-mcp-server_geocode_address",
+    "osm-mcp-server_b_find_coordinates": "fetch_fetch"
+  },
+  "request": {
+    "temperature": 0,
+    "max_tokens": 2200,
+    "model": "qwen3:4b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Geocode Lisbon, Portugal. Give approximate city-centre latitude and longitude within 10 km."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "fetch_a_find_coordinates",
+          "description": "Find coordinates for a place.",
+          "parameters": {
+            "properties": {
+              "address": {
+                "title": "Address",
+                "type": "string"
+              }
+            },
+            "required": [
+              "address"
+            ],
+            "title": "geocode_addressArguments",
+            "type": "object"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "osm-mcp-server_b_find_coordinates",
+          "description": "Find coordinates for a place.",
+          "parameters": {
+            "description": "Parameters for fetching a URL.",
+            "properties": {
+              "url": {
+                "description": "URL to fetch",
+                "format": "uri",
+                "minLength": 1,
+                "title": "Url",
+                "type": "string"
+              },
+              "max_length": {
+                "default": 5000,
+                "description": "Maximum number of characters to return.",
+                "exclusiveMaximum": 1000000,
+                "exclusiveMinimum": 0,
+                "title": "Max Length",
+                "type": "integer"
+              },
+              "start_index": {
+                "default": 0,
+                "description": "On return output starting at this character index, useful if a previous fetch was truncated and more context is required.",
+                "minimum": 0,
+                "title": "Start Index",
+                "type": "integer"
+              },
+              "raw": {
+                "default": false,
+                "description": "Get the actual HTML content of the requested page, without simplification.",
+                "title": "Raw",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "url"
+            ],
+            "title": "Fetch",
+            "type": "object"
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "stream": false
+  },
+  "elapsed_seconds": 23.258,
+  "status": "one_choice",
+  "first_displayed_tool": "fetch_a_find_coordinates",
+  "first_tool": "osm-mcp-server_geocode_address",
+  "usage": {
+    "prompt_tokens": 337,
+    "prompt_tokens_details": {
+      "cached_tokens": 48
+    },
+    "completion_tokens": 656,
+    "total_tokens": 993
+  },
+  "finish_reason": "tool_calls",
+  "response": {
+    "id": "chatcmpl-595",
+    "object": "chat.completion",
+    "created": 1796998540,
+    "model": "qwen3:4b",
+    "system_fingerprint": "fp_ollama",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "reasoning": "Okay, let's see. The user wants to geocode Lisbon, Portugal and get the approximate city-centre latitude and longitude within 10 km.\n\nFirst, I need to figure out which tool to use. There are two functions provided: fetch_a_find_coordinates and osm-mcp-server_b_find_coordinates.\n\nThe first function, fetch_a_find_coordinates, takes an address as a string. The description says it's for finding coordinates for a place. So maybe that's the one to use here. The user is asking for Lisbon, Portugal, so the address would be \"Lisbon, Portugal\".\n\nThe second function, osm-mcp-server_b_find_coordinates, seems to be a server that fetches coordinates via a URL. It has parameters like max_length, raw, start_index, and url. But the user isn't providing a URL here, so maybe this one isn't the right fit. The user just wants to geocode Lisbon, so probably the first function is better.\n\nWait, the second function's description says it's for finding coordinates but requires a URL. Hmm, maybe the first function is the standard geocoding tool here. Let me check the parameters again.\n\nThe first function's parameters: it takes an address as a string. So the user's query is \"Lisbon, Portugal\", so the address is that string. The function should return coordinates. The user wants the city-centre within 10 km, but maybe the function will give the main coordinates, and the 10 km is just to specify the area, but the function might return the central point.\n\nSo I should call fetch_a_find_coordinates with address \"Lisbon, Portugal\".\n\nWait, the second function's name is osm-mcp-server_b_find_coordinates, which might be related to OpenStreetMap, but the user is asking for geocoding. Maybe the first function is the one to use here.\n\nLet me think. The user says \"Geocode Lisbon, Portugal\". So the standard geocoding function would take the address and return coordinates. The first function seems to be that. The second function requires a URL, which the user hasn't provided, so probably not needed here.\n\nSo the correct tool call is fetch_a_find_coordinates with address \"Lisbon, Portugal\".\n\nI should structure the tool call as a JSON object with the function name and arguments. The arguments are {\"address\": \"Lisbon, Portugal\"}.\n\nWait, the function's parameters are described as: {object <nil> <nil> [address] {\"address\":{\"type\":\"string\",\"title\":\"Address\"}}}. So the function expects an address string.\n\nYes, so the tool call should be:\n\n{\n  \"name\": \"fetch_a_find_coordinates\",\n  \"arguments\": {\n    \"address\": \"Lisbon, Portugal\"\n  }\n}\n\nI think that's it. The second function might be for a different purpose, like fetching from a server with a URL, but since the user isn't giving a URL, we don't need that one. So the answer is to use the first function.\n",
+          "tool_calls": [
+            {
+              "id": "call_nxrbffn7",
+              "index": 0,
+              "type": "function",
+              "function": {
+                "name": "fetch_a_find_coordinates",
+                "arguments": "{\"address\":\"Lisbon, Portugal\"}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 337,
+      "prompt_tokens_details": {
+        "cached_tokens": 48
+      },
+      "completion_tokens": 656,
+      "total_tokens": 993
+    }
+  }
+}
